@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> <style>* {
+<head>  <meta charset="UTF-8">
+<style>* {
   box-sizing: border-box;
 }
 
@@ -81,23 +82,26 @@ section {
   padding: 60px 0;
 }
 .textbox1{
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
+  display: flex;
+  justify-content: center;
   background-image: url(css/images/blue-box.svg);
   background-size: 1200px 400px;
+  background-repeat: no-repeat;
   min-height: 400px;
   }
   .textbox2{
   background-image: url(css/images/mp3-background.svg);
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 1200px 1000px;
+  justify-content:center;
+  display: flex;
   min-height: 1000px;
   }
+  .mp3holder{
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  grid-gap: 10px;
+   
+  }
 </style>
-  <meta charset="UTF-8">
   <title>A Guide to Downtempo</title>
 </head>
 <body>
@@ -125,9 +129,10 @@ section {
 
     <section id="top-six">
       <div class="container">
-        <div class="textbox2">          
-        </div>
-      </div>
+        <div class="textbox2"></div>
+        <div class="mp3holder">
+          
+       </div></div>
     </section>
 
     <section id="history">
