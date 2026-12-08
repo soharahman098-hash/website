@@ -7,20 +7,20 @@
 
 @font-face {
   font-family: MyFont;
-  src: url('css/fonts/DOTMATRI.TTF');
+  src: url('css/fonts/DOTMATRI.TTF'); /*learned from w3 schools*/
 }
 
 @font-face{
   font-family: BodyFont;
-  src: url('css/fonts/milkman.ttf')
+  src: url('css/fonts/milkman.ttf')/*learned from w3 schools*/
 }
 body {
   margin: 0;
   min-height: 100vh;
   background-color: #dce6f0;
-  background-image: url('css/images/background-pic.svg');
+  background-image: url('css/images/background-pic.svg');/*learned from w3 schools*/
   background-size: cover;
-  background-repeat: no-repeat;
+  background-repeat: no-repeat;/*learned from w3 schools*/
   background-attachment: fixed;
   font-family: Arial, sans-serif;
 }
@@ -44,7 +44,7 @@ header {
 }
 
 .navbar ul {
-  display: flex;
+  display: flex; /*learned from ai*/
   gap: 32px;
   list-style: none;
   margin: 0;
@@ -91,16 +91,18 @@ section {
   }
   .textbox2{
   background-image: url(css/images/mp3-background.svg);
-  justify-content:center;
+  justify-content: center;
   display: flex;
   min-height: 1000px;
   }
   .mp3holder{
   display: grid;
-  grid-template-columns: auto auto auto auto;
-  grid-gap: 10px;
-   
+  grid-template-columns: repeat(4, 1fr); /*w3*/
+  grid-template-rows: repeat(2 ,306.56px auto);
+  gap: 20px;
+  padding: 40px;
   }
+
 </style>
   <title>A Guide to Downtempo</title>
 </head>
@@ -129,10 +131,18 @@ section {
 
     <section id="top-six">
       <div class="container">
-        <div class="textbox2"></div>
+        <div class="textbox2">
         <div class="mp3holder">
-          
-       </div></div>
+          <div> 
+          <img src="css/images/mp1.svg" width="auto height="auto"></div> 
+          <div> <img src="css/images/mp2.svg" width="auto" height="auto"></div>
+          <div><img src="css/images/mp3.svg" width="auto" height="auto"></div>
+          <div><img src="css/images/mp4.svg" width="auto" height="auto"></div>
+          <div> <img src="css/images/mp5.svg" width="auto" height="auto"> </div>
+          <div><img src="css/images/mp6.svg" width="auto" height="auto"> </div>
+        </div>
+      </div>
+      </div>
     </section>
 
     <section id="history">
