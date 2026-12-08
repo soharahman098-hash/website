@@ -106,11 +106,20 @@
 
       }
       
-      h4{ font-size: 15px;
+      .h3home{
+        font-size: 18px;
         font-family: BodyFont;
         text-align: center;
-    
-        
+        text-shadow: 1px 1px 2px #A3A3A3;
+        margin-top: -40px;
+        margin-bottom: 40px;
+      }
+
+      h4 {
+        font-size: 15px;
+        font-family: BodyFont;
+        text-align: center;
+
       }
 
       section {
@@ -119,11 +128,17 @@
 
       .textbox1 {
         display: flex;
+        opacity: 0.7;/*w3 schools*/
         justify-content: center;
         background-image: url(css/images/blue-box.svg);
         background-size: 1200px 400px;
         background-repeat: no-repeat;
+        text-align: center;
         min-height: 400px;
+        padding: 30px;
+        line-height: 2;
+        
+
       }
 
       .textbox2 {
@@ -133,37 +148,38 @@
         display: flex;
         min-height: 1000px;
       }
+
       .textbox3 {
         display: block;
         height: 288px;
         margin-top: 0px;
       }
+
       .textbox4 {
-  background-image: url(css/images/history-text-backing.svg);
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  min-height: 839px;
-  padding: 60px;
-}
+        background-image: url(css/images/history-text-backing.svg);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        min-height: 839px;
+        padding: 60px;
+      }
 
-.historygrid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  column-gap: 40px;
-}
+      .historygrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 40px;
+      }
 
-.historygrid h3,
-.historygrid p {
-    font-family: MyFont, Arial, sans-serif;
-  text-align: left;
-  font-size: 60px;
-}
+      .historygrid h3,
+      .historygrid p {
+        font-family: MyFont, Arial, sans-serif;
+        text-align: left;
+        font-size: 60px;
+      }
 
-.historygrid p {
-  line-height: 1.5;
-  font-size: 15px;
-  margin-top: -30;
-}
+      .historygrid p {
+        line-height: 1.5;
+        font-size: 15px;
+      }
 
       .mp3holder {
         display: grid;
@@ -178,9 +194,9 @@
         margin: 0 auto;
         align-self: flex-start;
       }
-      
 
-      
+
+
       .circles {
         position: absolute;
         top: 50%;
@@ -220,17 +236,18 @@
         width: 100%;
       }
 
-.box-text {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  text-align: center;
-  z-index: 2;
-  padding: 5px 10px;
- 
-}
-    
+
+      .box-text {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        z-index: 2;
+        padding: 5px 10px;
+
+      }
+
       #box2 img {
         display: block;
         width: 100%;
@@ -297,21 +314,34 @@
         grid-column: 4;
         grid-row: 2;
       }
-      .box-text h2, h4{
+
+      .box-text h2,
+      h4 {
         margin-bottom: 5px;
         color: white;
         text-shadow: 1px 1px 2px #2B2B2B;
       }
-      .historytitle{
-      background-image: url("css/images/a-history-background.svg");
-      min-height: 170px;
-      align-items: center;
-      z-index: -1;
+
+      .historytitle {
+        background-image: url("css/images/a-history-background.svg");
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        min-height: 170px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.7;
       }
-      
-.box-text p {
-  margin-top: 0;
-}
+
+      .historytitle h2 {
+        margin: 0;
+        color: white;
+        text-shadow: 1px 1px 2px #2B2B2B;
+      }
+
+      .box-text p {
+        margin-top: 0;
+      }
     </style>
     <title>A Guide to Downtempo</title>
   </head>
@@ -322,7 +352,8 @@
           <a href="#home" class="brand">the downtempo guide</a>
           <ul>
             <li><a href="#history">about</a></li>
-            <li><a href="#niche">niche</a></li>
+            <li><a href="#topsix">the top 6</a></li>
+            <li><a href="#facts">facts</a></li>
           </ul>
         </nav>
       </div>
@@ -332,13 +363,18 @@
       <section id="home">
         <div class="container">
           <h1>downtempo</h1>
-          <h3> a guide and history </h3>
+          <div class="h3home"> a guide and history </div>
           <div class="textbox1">
+          <h4>
+            Downtempo (or downbeat) is a broad label for electronic music that features an atmospheric sound and slower beats than would typically be found in dance music (downtempo tracks are usually around 90 BPM).[4] Closely related to ambient music but with greater emphasis on rhythm, the style may be played in relaxation clubs or as "warm-up or cool-down" music during a DJ set. Examples of downtempo subgenres include trip hop, ambient house, chillwave, psybient and lofi hip-hop. The style emerged in the late 1980s with the UK's Bristol scene that birthed Massive Attack, Portishead, and Tricky. In the 1990s, the style was heard internationally in artists such as Hooverphonic, Kruder & Dorfmeister, Fila Brazillia, and Thievery Corporation.Other prominent artists to emerge in the style include Underworld, Orbital, Fluke, Boards of Canada, Nicolas Jaar, and Bonobo. <i>(wikipedia) </i>
+
+
+            </h4>
           </div>
         </div>
       </section>
 
-      <section id="top-six">
+      <section id="topsix">
         <div class="container">
           <div class="textbox2">
             <div class="mp3holder">
@@ -355,8 +391,8 @@
 
                 <div class="box-text">
                   <h2>my top six picks</h2>
-                 <h4>
-                these are iconic and genre-defining downtempo records everyone should hear. these albums represent the diversity and richness of the downtempo genre
+                  <h4>
+                    these are iconic and genre-defining downtempo records everyone should hear. these albums represent the diversity and richness of the downtempo genre
                   </h4>
                 </div>
               </div>
@@ -398,42 +434,42 @@
           </div>
         </div>
       </section>
-  <section id="history">
-  <div class="container">
-    <div class="historytitle">
-      <h2>a history</h2>
-    </div>
-    <div class="textbox4">
-      <div class="historygrid">
-        <div>
-          <h3>characteristics</h3>
-          <p>Atmospheric sound: artists focus more on layered sounds and mood than on catchy melodies or riffs
-Slow beats: songs typically feature beats around 90 BPM
-Gentle melodies: artists typically include more melodic phrases than straightforward ambient music</p>
+      <section id="facts">
+        <div class="container">
+          <div class="historytitle">
+            <h2> facts 4 u</h2>
+          </div>
+          <div class="textbox4">
+            <div class="historygrid">
+              <div>
+                <h3>characteristics</h3>
+                <p>Atmospheric sound: artists focus more on layered sounds and mood than on catchy melodies or riffs
+                  Slow beats: songs typically feature beats around 90 BPM
+                  Gentle melodies: artists typically include more melodic phrases than straightforward ambient music</p>
+              </div>
+              <div>
+                <h3>meet my mom: bristol sound</h3>
+                <p>Downtempo emerged from the uk's late-1980s bristol sound, which developed a slow, psychedelic fusion of hip-hop with electronic music known as "trip hop" and birthed artists such as Massive Attack, Portishead, and Tricky. The 1990s brought on a wave of slower paced music which was played throughout chillout rooms—the relaxation sections of the clubs or dedicated sections at electronic music events</p>
+              </div>
+              <div>
+                <h3>looking to warm up?</h3>
+                <p>Downtempo music and beats are classically used as “warm up” or “wind down” music in dj sets, and clubs. Looking to chill out? put some downtempo on</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <div>
-          <h3>meet my mom: bristol sound</h3>
-          <p>Downtempo emerged from the uk's late-1980s bristol sound, which developed a slow, psychedelic fusion of hip-hop with electronic music known as "trip hop" and birthed artists such as Massive Attack, Portishead, and Tricky. The 1990s brought on a wave of slower paced music which was played throughout chillout rooms—the relaxation sections of the clubs or dedicated sections at electronic music events</p>
-        </div>
-        <div>
-          <h3>looking to warm up?</h3>
-          <p>Downtempo music and beats are classically used as “warm up” or “wind down” music in dj sets, and clubs. Looking to chill out? put some downtempo on</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+      </section>
 
       <section id="niche">
         <div class="container">
-          <h2>niche</h2>
+          <h2> niche</h2>
         </div>
       </section>
     </main>
 
     <footer>
       <div class="container">
-        <p>Contact: <a href="mailto:youruserid@uwaterloo.ca">s258rahm@uwaterloo.ca</a></p>
+        <p>Contact: <a href="mailto:s258rahm@uwaterloo.ca">s258rahm@uwaterloo.ca</a></p>
       </div>
     </footer>
   </body>
