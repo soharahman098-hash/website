@@ -1,252 +1,361 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>  <meta charset="UTF-8">
-<style>* {
-  box-sizing: border-box;
-}
+  <head>
+    <meta charset="UTF-8">
+    <style>
+      * {
+        box-sizing: border-box;
+      }
 
-@font-face {
-  font-family: MyFont;
-  src: url('css/fonts/DOTMATRI.TTF'); /*learned from w3 schools*/
-}
+      @font-face {
+        font-family: MyFont;
+        src: url('css/fonts/DOTMATRI.TTF');
+        /*learned from w3 schools*/
+      }
 
-@font-face{
-  font-family: BodyFont;
-  src: url('css/fonts/milkman.ttf')/*learned from w3 schools*/
-}
-body {
-  margin: 0;
-  min-height: 100vh;
-  background-color: #dce6f0;
-  background-image: url('css/images/background-pic.svg');/*learned from w3 schools*/
-  background-size: cover;
-  background-repeat: no-repeat;/*learned from w3 schools*/
-  background-attachment: fixed;
-  font-family: Arial, sans-serif;
-}
+      @font-face {
+        font-family: BodyFont;
+        src: url('css/fonts/milkman.ttf')
+          /*learned from w3 schools*/
+      }
 
-
-.container {
-  display: block;
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  
-}
-
-header {
-  background: linear-gradient(180deg, #e8e8e8 0%, #b0b0b0 100%);
-}
-
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.navbar ul {
-  display: flex; /*learned from ai*/
-  gap: 32px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.navbar a {
-  font-family: MyFont, monospace;
-  display: block;
-  padding: 20px 0;
-  text-decoration: none;
-}
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-color: #dce6f0;
+        background-image: url('css/images/background-pic.svg');
+        /*learned from w3 schools*/
+        background-size: cover;
+        background-repeat: no-repeat;
+        /*learned from w3 schools*/
+        background-attachment: fixed;
+        font-family: Arial, sans-serif;
+      }
 
 
-.navbar a:link    { color: black; }
-.navbar a:visited { color: black; }
-.navbar a:hover   { color: white; }
-.navbar a:active  { color: #0033aa; }
+      .container {
+        display: block;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
 
-h1, h2 {
-  font-family: MyFont, monospace;
-  color: #001878;
-  font-size: 60px;
+      }
+
+      header {
+        background: linear-gradient(180deg, #e8e8e8 0%, #b0b0b0 100%);
+      }
+      
+      p{
+      font-family: MyFont;
+      font-size: 15px;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .navbar ul {
+        display: flex;
+        /*learned from ai*/
+        gap: 32px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .navbar a {
+        font-family: MyFont, monospace;
+        display: block;
+        padding: 20px 0;
+        text-decoration: none;
+      }
+
+
+      .navbar a:link {
+        color: black;
+      }
+
+      .navbar a:visited {
+        color: black;
+      }
+
+      .navbar a:hover {
+        color: white;
+      }
+
+      .navbar a:active {
+        color: #0033aa;
+      }
+
+      h1,
+      h2 {
+        font-family: MyFont, monospace;
+        color: #001878;
+        font-size: 60px;
+        text-align: center;
+        text-shadow: 1px 1px 4px #A3A3A3;
+      }
+
+      h3 {
+        font-size: 18px;
+        font-family: BodyFont;
+        text-align: center;
+        text-shadow: 1px 1px 2px #A3A3A3;
+
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .textbox1 {
+        display: flex;
+        justify-content: center;
+        background-image: url(css/images/blue-box.svg);
+        background-size: 1200px 400px;
+        background-repeat: no-repeat;
+        min-height: 400px;
+      }
+
+      .textbox2 {
+        background-repeat: no-repeat;
+        background-image: url(css/images/mp3-background.svg);
+        justify-content: center;
+        display: flex;
+        min-height: 1000px;
+      }
+
+      .mp3holder {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: auto auto;
+        gap: 6px;
+        padding: 60px;
+      }
+      
+      .textbox3 {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+        transform: translate(0%, 11%);
+      }
+
+
+      .circles {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: -1;
+        pointer-events: none;
+
+      }
+
+      .card {
+        position: relative;
+        z-index: 1;
+        justify-self: center;
+        align-self: center;
+        transform: translateX(-5px);
+      }
+
+      .player-text {
+        margin-top: 0px;
+        text-align: center;
+        width: 100%;
+      }
+
+      .player {
+        display: block;
+      }
+
+      .player:hover {
+        transform: scale(1.05);
+      }
+
+      .mp3holder #box2 {
+        grid-column: 2/4;
+
+      }
+
+      .circle1 {
+        transform: translate(-53%, -52%);
+      }
+
+      .circle2 {
+        transform: translate(-55%, -52%);
+      }
+
+      .circle3 {
+        transform: translate(-53%, -51%);
+      }
+
+      .circle4 {
+        transform: translate(-51%, -55%);
+      }
+
+      .circle5 {
+        transform: translate(-51%, -52%)
+      }
+
+      .circle6 {
+        transform: translate(-50%, -55%);
+      }
+      .description {
   text-align: center;
-  text-shadow: 1px 1px 4px #A3A3A3;
+  grid-row: 2;
 }
-h3{
-font-size: 18px;
-font-family: BodyFont;
-text-align: center;
-text-shadow: 1px 1px 2px #A3A3A3;
+#text1 { grid-column: 1; grid-row: 2; }
+#text2 { grid-column: 4; grid-row: 2; }
+#text3 { grid-column: 1; grid-row: 4; }
+#text4 { grid-column: 2; grid-row: 4; }
+#text5 { grid-column: 3; grid-row: 4; }
+#text6 { grid-column: 4; grid-row: 4; }
 
-}
-section {
-  padding: 60px 0;
-}
-.textbox1{
-  display: flex;
-  justify-content: center;
-  background-image: url(css/images/blue-box.svg);
-  background-size: 1200px 400px;
-  background-repeat: no-repeat;
-  min-height: 400px;
-  }
-  .textbox2{
-  background-repeat: no-repeat;
-  background-image: url(css/images/mp3-background.svg);
-  justify-content: center;
-  display: flex;
-  min-height: 1000px;
-  }
-  .textbox3 {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-}
-  .mp3holder{
-  display: grid;
-  grid-template-columns: repeat(4, 1fr); /*w3*/
-  grid-template-rows: repeat(2 ,306.56px auto);
-  gap: 60px;
-  padding: 60px;
-  }
-  .circles{
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: -1; 
-  pointer-events: none;
-
-  }
-  
-.card {
-  position: relative;
-  z-index: 1;
-  justify-self: center;
-  align-self: center;
-  transform: translateX(-5px);
-}
-  
-.player {
-  display: block;
-}
-  .player:hover {
-  transform: scale(1.05);
+   #player1 {
+  grid-column: 1;
+  grid-row: 1;
 }
 
-  .mp3holder #box2{
-  grid-column: 2/4;
-
-  
-  }
-  .mp3holder #box3{
-  grid-column: 3/4;
-  }
-  
-  .circle1 {
-  transform: translate(-53%, -52%);
+#player2 {
+  grid-column: 4;
+  grid-row: 1;
 }
 
-.circle2 {
-  transform: translate(-55%, -52%);
+#player3 {
+  grid-column: 1;
+  grid-row: 3;
 }
 
-.circle3 {
-  transform: translate(-53%, -51%);
+#player4 {
+  grid-column: 2;
+  grid-row: 3;
 }
-  .circle4{
-  transform: translate(-51%, -55%);
-  }
-  .circle5{
-  transform: translate(-51%, -52%)
-  }
-  .circle6{
-  transform: translate(-50%, -55%);
-  }
-</style>
-  <title>A Guide to Downtempo</title>
-</head>
-<body>
-  <header>
-    <div class="container">
-      <nav class="navbar">
-        <a href="#home" class="brand">the downtempo guide</a>
-        <ul>
-          <li><a href="#history">about</a></li>
-          <li><a href="#niche">niche</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
 
-  <main>
-    <section id="home">
+#player5 {
+  grid-column: 3;
+  grid-row: 3;
+}
+
+#player6 {
+  grid-column: 4;
+  grid-row: 3;
+}
+    </style>
+    <title>A Guide to Downtempo</title>
+  </head>
+  <body>
+    <header>
       <div class="container">
-        <h1>downtempo</h1>
-        <h3> a guide and history </h3>
-        <div class="textbox1">
-         </div>
+        <nav class="navbar">
+          <a href="#home" class="brand">the downtempo guide</a>
+          <ul>
+            <li><a href="#history">about</a></li>
+            <li><a href="#niche">niche</a></li>
+          </ul>
+        </nav>
       </div>
-    </section>
+    </header>
 
-    <section id="top-six">
-      <div class="container">
-        <div class="textbox2">
-        <div class="mp3holder">
-        <div class="card">
-        <div class="circles circle1">
-          <img src="css/images/mp1-circles.svg"></div>
-          <img class="player"src="css/images/mp1.svg">
+    <main>
+      <section id="home">
+        <div class="container">
+          <h1>downtempo</h1>
+          <h3> a guide and history </h3>
+          <div class="textbox1">
           </div>
-          <div id="box2"><img class="textbox3" src="css/images/top-6-back.svg"></div>
-          
-          
-         <div class="card">
-          <div class="circles circle2">
-            <img src="css/images/mp2-circles.svg"></div>
-             <img class="player"src="css/images/mp2.svg"></div>
-          
-          <div class="card">
-          <div class="circles circle3">
-            <img src="css/images/mp3-circles.svg"></div>
-            <div><img class="player" src="css/images/mp3.svg"></div> </div>
-            
-          <div class="card">
-          <div class="circles circle4"> 
-            <img src="css/images/mp4-circles.svg"></div>
-            <img class="player" src="css/images/mp4.svg"></div>
-          
-          <div class="card">
-          <div class="circles circle5"> 
-            <img src="css/images/mp5-circles.svg"></div>
-            <img class="player" src="css/images/mp5.svg"></div>
-          
-          <div class="card">
-          <div class="circles circle6"> 
-            <img src="css/images/mp6-circles.svg"></div>
-            <img class="player" src="css/images/mp6.svg"> </div></div>
-      </div>
-      </div>
-    </section>
+        </div>
+      </section>
 
-    <section id="history">
+      <section id="top-six">
+        <div class="container">
+          <div class="textbox2">
+            <div class="mp3holder">
+              <div class="card" id="player1">
+                <div class="circles circle1">
+                  <img src="css/images/mp1-circles.svg">
+                </div>
+                <img class="player"src="css/images/mp1.svg">
+                </div>
+  
+
+              <div id="box2"><img class="textbox3" src="css/images/top-6-back.svg"></div>
+
+
+              <div class="card" id="player2">
+                <div class="circles circle2">
+                  <img src="css/images/mp2-circles.svg">
+                </div>
+                <img class="player" src="css/images/mp2.svg">
+              </div>
+
+              <div class="card" id="player3">
+                <div class="circles circle3">
+                  <img src="css/images/mp3-circles.svg">
+                </div>
+                <div><img class="player" src="css/images/mp3.svg"></div>
+              </div>
+
+              <div class="card" id="player4">
+                <div class="circles circle4">
+                  <img src="css/images/mp4-circles.svg">
+                </div>
+                <img class="player" src="css/images/mp4.svg">
+              </div>
+
+              <div class="card" id="player5">
+                <div class="circles circle5">
+                  <img src="css/images/mp5-circles.svg">
+                </div>
+                <img class="player" src="css/images/mp5.svg">
+              </div>
+
+              <div class="card" id="player6">
+                <div class="circles circle6">
+                  <img src="css/images/mp6-circles.svg">
+                </div>
+                <img class="player" src="css/images/mp6.svg">
+              </div>
+              
+              <div class="description" id="text1">
+                <h3>descriptors</h3>
+                <p>nocturnal, dark, urban, mysterious, atmospheric,</p>
+              </div>
+
+              <div class="description" id="text2">
+                <h3>descriptors</h3>
+                <p>sensual, soothing, love, female vocalist, romantic</p>
+              </div>
+
+              <div class="description" id="text3">
+                <h3>DESCRIPTORS</h3>
+                <p>melancholic, nocturnal, mysterious, atmospheric</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="history">
+        <div class="container">
+          <h2>a history</h2>
+        </div>
+      </section>
+
+      <section id="niche">
+        <div class="container">
+          <h2>niche</h2>
+        </div>
+      </section>
+    </main>
+
+    <footer>
       <div class="container">
-        <h2>a history</h2>
+        <p>Contact: <a href="mailto:youruserid@uwaterloo.ca">youruserid@uwaterloo.ca</a></p>
       </div>
-    </section>
-
-    <section id="niche">
-      <div class="container">
-        <h2>niche</h2>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>Contact: <a href="mailto:youruserid@uwaterloo.ca">youruserid@uwaterloo.ca</a></p>
-    </div>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>
