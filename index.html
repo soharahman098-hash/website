@@ -44,10 +44,10 @@
       header {
         background: linear-gradient(180deg, #e8e8e8 0%, #b0b0b0 100%);
       }
-      
-      p{
-      font-family: MyFont;
-      font-size: 15px;
+
+      p {
+        font-family: MyFont;
+        font-size: 15px;
       }
 
       .navbar {
@@ -128,27 +128,30 @@
       }
 
       .mp3holder {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        grid-template-rows: auto auto;
-        gap: 6px;
-        padding: 60px;
-      }
-      
-      .textbox3 {
-        display: block;
-        width: 100%;
-        max-width: 100%;
-        height: 100%;
-        transform: translate(0%, 11%);
-      }
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 60px;
+  row-gap: 60px;
+  padding: 60px 60px;
+  
+  width: fit-content;
+  height: fit-content;
+  margin: 0 auto;
+  align-self: flex-start;
+}
+.textbox3 {
+  display: block;
+  height: 288px;
+  margin-top: 0px;
+}
 
 
       .circles {
         position: absolute;
         top: 50%;
         left: 50%;
-        transform: translate(-50%, -50%);
+       
         z-index: -1;
         pointer-events: none;
 
@@ -176,9 +179,22 @@
         transform: scale(1.05);
       }
 
-      .mp3holder #box2 {
-        grid-column: 2/4;
+     .mp3holder #box2 {
+  grid-column: 2 / 4;
+grid-row: 1;
+  width: 100%;
+  min-width: 0;
+  align-self: start;
 
+
+
+}
+
+#box2 img {
+  display: block;
+  width: 100%;
+   min-width: 0;
+  overflow: hidden;
       }
 
       .circle1 {
@@ -204,46 +220,42 @@
       .circle6 {
         transform: translate(-50%, -55%);
       }
+
       .description {
-  text-align: center;
-  grid-row: 2;
-}
-#text1 { grid-column: 1; grid-row: 2; }
-#text2 { grid-column: 4; grid-row: 2; }
-#text3 { grid-column: 1; grid-row: 4; }
-#text4 { grid-column: 2; grid-row: 4; }
-#text5 { grid-column: 3; grid-row: 4; }
-#text6 { grid-column: 4; grid-row: 4; }
+        text-align: center;
+        grid-row: 2;
+      }
 
-   #player1 {
-  grid-column: 1;
-  grid-row: 1;
-}
+  
+      #player1 {
+        grid-column: 1;
+        grid-row: 1;
+      }
 
-#player2 {
-  grid-column: 4;
-  grid-row: 1;
-}
+      #player2 {
+        grid-column: 4;
+        grid-row: 1;
+      }
 
-#player3 {
-  grid-column: 1;
-  grid-row: 3;
-}
+      #player3 {
+        grid-column: 1;
+        grid-row: 2;
+      }
 
-#player4 {
-  grid-column: 2;
-  grid-row: 3;
-}
+      #player4 {
+        grid-column: 2;
+        grid-row: 2;
+      }
 
-#player5 {
-  grid-column: 3;
-  grid-row: 3;
-}
+      #player5 {
+        grid-column: 3;
+        grid-row: 2;
+      }
 
-#player6 {
-  grid-column: 4;
-  grid-row: 3;
-}
+      #player6 {
+        grid-column: 4;
+        grid-row: 2;
+      }
     </style>
     <title>A Guide to Downtempo</title>
   </head>
@@ -278,9 +290,9 @@
                 <div class="circles circle1">
                   <img src="css/images/mp1-circles.svg">
                 </div>
-                <img class="player"src="css/images/mp1.svg">
-                </div>
-  
+                <img class="player" src="css/images/mp1.svg">
+              </div>
+
 
               <div id="box2"><img class="textbox3" src="css/images/top-6-back.svg"></div>
 
@@ -318,21 +330,6 @@
                   <img src="css/images/mp6-circles.svg">
                 </div>
                 <img class="player" src="css/images/mp6.svg">
-              </div>
-              
-              <div class="description" id="text1">
-                <h3>descriptors</h3>
-                <p>nocturnal, dark, urban, mysterious, atmospheric,</p>
-              </div>
-
-              <div class="description" id="text2">
-                <h3>descriptors</h3>
-                <p>sensual, soothing, love, female vocalist, romantic</p>
-              </div>
-
-              <div class="description" id="text3">
-                <h3>DESCRIPTORS</h3>
-                <p>melancholic, nocturnal, mysterious, atmospheric</p>
               </div>
             </div>
           </div>
