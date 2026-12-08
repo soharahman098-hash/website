@@ -1,0 +1,72 @@
+<svg width="214" height="303" viewBox="0 0 214 303" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse opacity="0.59" cx="73.5" cy="22.5" rx="21.5" ry="22.5" fill="url(#paint0_radial_135_15)"/>
+<ellipse opacity="0.59" cx="167.366" cy="124.32" rx="8.56539" ry="8.64" fill="url(#paint1_radial_135_15)"/>
+<ellipse opacity="0.59" cx="113.051" cy="283.364" rx="100.949" ry="19.2" fill="url(#paint2_radial_135_15)"/>
+<g opacity="0.59" filter="url(#filter0_f_135_15)">
+<ellipse cx="35" cy="115" rx="31" ry="30" fill="url(#paint3_radial_135_15)"/>
+<mask id="stroke0_135_15" fill="white">
+<path d="M66 115C66 131.569 52.1208 145 35 145C17.8792 145 4 131.569 4 115C4 98.4315 17.8792 85 35 85C52.1208 85 66 98.4315 66 115Z"/>
+</mask>
+<ellipse cx="35" cy="115" rx="31" ry="30" stroke-width="2" stroke="black" mask="url(#stroke0_135_15)"/>
+</g>
+<g opacity="0.59" filter="url(#filter1_f_135_15)">
+<ellipse cx="179" cy="215" rx="30" ry="31" fill="url(#paint4_radial_135_15)"/>
+</g>
+<g opacity="0.59" filter="url(#filter2_f_135_15)">
+<ellipse cx="19.5" cy="57" rx="7.5" ry="8" fill="url(#paint5_radial_135_15)"/>
+</g>
+<g opacity="0.59" filter="url(#filter3_f_135_15)">
+<circle cx="203" cy="172" r="5" fill="url(#paint6_radial_135_15)"/>
+</g>
+<defs>
+<filter id="filter0_f_135_15" x="0" y="81" width="70" height="68" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_135_15"/>
+</filter>
+<filter id="filter1_f_135_15" x="145" y="180" width="68" height="70" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_135_15"/>
+</filter>
+<filter id="filter2_f_135_15" x="8" y="45" width="23" height="24" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_135_15"/>
+</filter>
+<filter id="filter3_f_135_15" x="194" y="163" width="18" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_135_15"/>
+</filter>
+<radialGradient id="paint0_radial_135_15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(73.5 22.5) rotate(90) scale(22.5 21.5)">
+<stop offset="0.802885" stop-color="#8B92AF"/>
+<stop offset="1" stop-color="#030303"/>
+</radialGradient>
+<radialGradient id="paint1_radial_135_15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(167.366 124.32) rotate(90) scale(8.64 8.56539)">
+<stop offset="0.802885" stop-color="#FFF8DC"/>
+<stop offset="1" stop-color="#606060"/>
+</radialGradient>
+<radialGradient id="paint2_radial_135_15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(113.051 283.364) rotate(90) scale(19.2 100.949)">
+<stop offset="0.802885" stop-color="#FDF6E9"/>
+<stop offset="1" stop-color="#001878"/>
+</radialGradient>
+<radialGradient id="paint3_radial_135_15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(35 115) rotate(90) scale(30 31)">
+<stop offset="0.802885" stop-color="#7F86AE"/>
+<stop offset="1" stop-color="#05092C"/>
+</radialGradient>
+<radialGradient id="paint4_radial_135_15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(179 215) rotate(90) scale(31 30)">
+<stop offset="0.543269" stop-color="#BFBBB3"/>
+<stop offset="1" stop-color="#48639D"/>
+</radialGradient>
+<radialGradient id="paint5_radial_135_15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(19.5 57) rotate(-90) scale(8 7.5)">
+<stop offset="0.264423" stop-color="#9EA6BA"/>
+<stop offset="0.802885" stop-color="#48639D"/>
+<stop offset="1" stop-color="#030725"/>
+</radialGradient>
+<radialGradient id="paint6_radial_135_15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(203 172) rotate(-90) scale(5)">
+<stop offset="0.4375" stop-color="#9EA6BA"/>
+<stop offset="1" stop-color="#48639D"/>
+</radialGradient>
+</defs>
+</svg>
