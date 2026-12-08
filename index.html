@@ -107,26 +107,30 @@ section {
   display: grid;
   grid-template-columns: repeat(4, 1fr); /*w3*/
   grid-template-rows: repeat(2 ,306.56px auto);
-  gap:60px;
+  gap: 60px;
   padding: 60px;
   }
   .circles{
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-53%, -55%);
+  transform: translate(-50%, -50%);
   z-index: -1; 
   pointer-events: none;
 
   }
-  .card{
+  
+.card {
   position: relative;
   z-index: 1;
-  }
-    .player{
-  position:relative;
-  transition: transform 0.25s;
-  }
+  justify-self: center;
+  align-self: center;
+  transform: translateX(-5px);
+}
+  
+.player {
+  display: block;
+}
   .player:hover {
   transform: scale(1.05);
 }
@@ -139,7 +143,27 @@ section {
   .mp3holder #box3{
   grid-column: 3/4;
   }
+  
+  .circle1 {
+  transform: translate(-53%, -52%);
+}
 
+.circle2 {
+  transform: translate(-55%, -52%);
+}
+
+.circle3 {
+  transform: translate(-53%, -51%);
+}
+  .circle4{
+  transform: translate(-51%, -55%);
+  }
+  .circle5{
+  transform: translate(-51%, -52%)
+  }
+  .circle6{
+  transform: translate(-50%, -55%);
+  }
 </style>
   <title>A Guide to Downtempo</title>
 </head>
@@ -171,35 +195,37 @@ section {
         <div class="textbox2">
         <div class="mp3holder">
         <div class="card">
-        <div class="circles">
+        <div class="circles circle1">
           <img src="css/images/mp1-circles.svg"></div>
           <img class="player"src="css/images/mp1.svg">
           </div>
-          <div id="box2"><img class ="textbox3" src="css/images/top-6-back.svg"></div>
+          <div id="box2"><img class="textbox3" src="css/images/top-6-back.svg"></div>
           
           
          <div class="card">
-          <div class="circles">
+          <div class="circles circle2">
             <img src="css/images/mp2-circles.svg"></div>
-         <img class="player"src="css/images/mp2.svg"></div>
+             <img class="player"src="css/images/mp2.svg"></div>
+          
           <div class="card">
-          <div class="circles">
+          <div class="circles circle3">
             <img src="css/images/mp3-circles.svg"></div>
             <div><img class="player" src="css/images/mp3.svg"></div> </div>
             
           <div class="card">
-          <div class="circles"> 
+          <div class="circles circle4"> 
             <img src="css/images/mp4-circles.svg"></div>
-            <img src="css/images/mp4.svg"></div>
+            <img class="player" src="css/images/mp4.svg"></div>
           
           <div class="card">
-          <div class="circles"> 
-            <img src="css/images/mp5-circles">
-            <img src="css/images/mp5.svg" width="auto" height="auto"> </div></div>
+          <div class="circles circle5"> 
+            <img src="css/images/mp5-circles.svg"></div>
+            <img class="player" src="css/images/mp5.svg"></div>
+          
           <div class="card">
-          <div class="circles"> 
+          <div class="circles circle6"> 
             <img src="css/images/mp6-circles.svg"></div>
-            <img src="css/images/mp6.svg"></div>
+            <img class="player" src="css/images/mp6.svg"> </div></div>
       </div>
       </div>
     </section>
