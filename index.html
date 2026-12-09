@@ -323,7 +323,7 @@
       }
       
       .quote-text{
-         margin-bottom: 5px;
+        margin-bottom: 5px;
         font-size: 60px;
         color: white;
         text-shadow: 1px 1px 2px #2B2B2B;
@@ -358,7 +358,7 @@
         <nav class="navbar">
           <a href="#home" class="brand">the downtempo guide</a>
           <ul>
-            <li><a href="#history">about</a></li>
+            <li><a href="#home">about</a></li>
             <li><a href="#topsix">the top 6</a></li>
             <li><a href="#facts">facts</a></li>
           </ul>
@@ -371,7 +371,7 @@
         <div class="container">
           <h1>downtempo</h1>
           <div class="h3home"> a guide and history </div>
-          <div class="textbox1"> <div class="quotetext">
+          <div class="textbox1"> <div class="quote-text">
             
           <h4>
             Downtempo (or downbeat) is a broad label for electronic music that features an atmospheric sound and slower beats than would typically be found in dance music (downtempo tracks are usually around 90 BPM). Closely related to ambient music but with greater emphasis on rhythm, the style may be played in relaxation clubs or as "warm-up or cool-down" music during a DJ set. Examples of downtempo subgenres include trip hop, ambient house, chillwave, psybient and lofi hip-hop. <i>(wikipedia) </i>
@@ -382,22 +382,27 @@
           </div>
         </div>
       </section>
+     
 
       <section id="topsix">
         <div class="container">
           <div class="textbox2">
             <div class="mp3holder">
               <div class="card" id="player1">
+                
+                 <audio id="mezzanine" preload="none">
+                
+                  <source src="css/audio/Teardrop.mp3" type="audio/mpeg">
+                    </audio>
                 <div class="circles circle1">
-                  <img src="css/images/mp1-circles.svg">
+                  <img src="css/images/mp1-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
-                <img class="player" src="css/images/mp1.svg">
+                <img class="player" src="css/images/mp1.svg" alt="A mp3 player of Mezzanine by Massive Attack" onclick="toggleAudio('mezzanine')">
               </div>
 
 
               <div id="box2">
                 <img class="textbox3" src="css/images/top-6-back.svg">
-
                 <div class="box-text">
                   <h2>my top six picks</h2>
                   <h4>
@@ -405,11 +410,16 @@
                   </h4>
                 </div>
               </div>
+              
               <div class="card" id="player2">
+                <audio id="Kiss-Of-Life" preload="none">
+                <source src="css/audio/Kiss-Of-Life.mp3" type="audio/mpeg">
+                </audio>
+                                                                                             
                 <div class="circles circle2">
-                  <img src="css/images/mp2-circles.svg">
+                  <img src="css/images/mp2-circles.svg"  alt="circles correlating to the colors of album color">
                 </div>
-                <img class="player" src="css/images/mp2.svg">
+                <img class="player" src="css/images/mp2.svg" alt="a mp3 player of Love Deluxe by Sade" onclick="toggleAudio('Kiss-Of-Life')">
               </div>
 
               <div class="card" id="player3">
@@ -421,21 +431,21 @@
 
               <div class="card" id="player4">
                 <div class="circles circle4">
-                  <img src="css/images/mp4-circles.svg">
+                  <img src="css/images/mp4-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
                 <img class="player" src="css/images/mp4.svg">
               </div>
 
               <div class="card" id="player5">
                 <div class="circles circle5">
-                  <img src="css/images/mp5-circles.svg">
+                  <img src="css/images/mp5-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
                 <img class="player" src="css/images/mp5.svg">
               </div>
 
               <div class="card" id="player6">
                 <div class="circles circle6">
-                  <img src="css/images/mp6-circles.svg">
+                  <img src="css/images/mp6-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
                 <img class="player" src="css/images/mp6.svg">
               </div>
@@ -481,5 +491,21 @@
         <p>Contact: <a href="mailto:s258rahm@uwaterloo.ca">s258rahm@uwaterloo.ca</a></p>
       </div>
     </footer>
+    <script>
+    
+   
+      
+    function toggleAudio(audioID){
+    console.log("clicked")
+    let x= document.getElementById(audioID);
+     if (x.paused ) {
+       x.play();
+      
+     } else{
+       x.pause();
+     }
+       
+     }
+    </script>
   </body>
 </html>
