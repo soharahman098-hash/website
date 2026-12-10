@@ -15,7 +15,7 @@
 
       @font-face {
         font-family: BodyFont;
-        src: url('css/fonts/milkman.ttf')
+        src: url('css/fonts/milkman.ttf');
           /*learned from w3 schools*/
       }
 
@@ -42,13 +42,16 @@
       }
 
       header {
+        position: sticky; 
         background: linear-gradient(180deg, #e8e8e8 0%, #b0b0b0 100%);
       }
 
       p {
-        font-family: MyFont;
+        font-family: BodyFont;
         font-size: 15px;
-      } 
+        line-height: 2;
+        word-spacing: 3px; /* w3 schools*/
+      }
 
       .navbar {
         display: flex;
@@ -89,24 +92,30 @@
         color: #0033aa;
       }
 
-      h1,
+      h1{ font-family: MyFont, monospace;
+        color: #001878;
+        font-size: 75px;
+        text-align: center;
+        text-shadow: 1px 1px 4px #A3A3A3;
+        
+      }
       h2 {
         font-family: MyFont, monospace;
         color: #001878;
-        font-size: 60px;
+        font-size: 65px;
         text-align: center;
         text-shadow: 1px 1px 4px #A3A3A3;
       }
 
       h3 {
-        font-size: 18px;
+        font-size: 50px;
         font-family: BodyFont;
         text-align: center;
         text-shadow: 1px 1px 2px #A3A3A3;
 
       }
-      
-      .h3home{
+
+      .h3home {
         font-size: 18px;
         font-family: BodyFont;
         text-align: center;
@@ -128,7 +137,8 @@
 
       .textbox1 {
         display: flex;
-        opacity: 0.7;/*w3 schools*/
+        opacity: 0.7;
+        /*w3 schools*/
         justify-content: center;
         background-image: url(css/images/blue-box.svg);
         background-size: 1200px 400px;
@@ -137,7 +147,7 @@
         min-height: 400px;
         padding: 30px;
         line-height: 2;
-        
+
 
       }
 
@@ -155,34 +165,76 @@
         margin-top: 0px;
       }
 
-      .textbox4 {
-        background-image: url(css/images/history-text-backing.svg);
-        background-repeat: no-repeat;
-        background-size: 100% 100%;
-        min-height: 839px;
-        padding: 130px;
+    .textbox4 {
+  background-image: url(css/images/history-text-backing.svg);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  aspect-ratio: 1200 / 839;
+  padding: 0 10.8%;
+}
+
+
+.textbox4 p {
+  margin-top: -40px;
+  font-size: clamp(11px, 1.25vw, 15px); /*ai helped w clamp*/
+}
+.factsgrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 3%;
+}
+
+     
+.factsgrid h3 {
+  font-family: MyFont, Arial, sans-serif;
+  text-align: left;
+  font-size: clamp(22px, 4.2vw, 50px);
+  overflow-wrap: anywhere;
+}
+
+
+      .factsgrid img {
+        width: 100%;
+        height: auto;
+        display: block;
       }
       
-      .textbox4 p{
-        margin-top: -40px;
+      .facts-wrapper {
+      position: relative;
       }
 
-      .factsgrid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        column-gap: 40px;
+  .facts-decoration {
+  position: absolute;
+  right: -10%;
+  bottom: -65px;
+  scale: 80%;
+  z-index: 5;
+}
+
+      .facts-decoration img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+      .facts-decoration:hover {
+        transform: scale(1.05);
+      }
+      .massiveattack-figure {
+        margin: 15px 0;
+        width: 100%;
       }
 
-      .factsgrid h3,
-      .factsgrid p {
-        font-family: MyFont, Arial, sans-serif;
+      .massiveattack-figure img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .massiveattack-figure figcaption {
+        font-family: BodyFont;
+        font-size: 13px;
         text-align: left;
-        font-size: 60px;
-      }
-
-      .factsgrid p {
-        line-height: 1.5;
-        font-size: 15px;
+        margin-top: 8px;
       }
 
       .mp3holder {
@@ -243,7 +295,7 @@
 
       .box-text {
         position: absolute;
-        top: 0;
+        top: -20;
         left: 0;
         width: 100%;
         text-align: center;
@@ -325,8 +377,8 @@
         color: white;
         text-shadow: 1px 1px 2px #2B2B2B;
       }
-      
-      .quote-text{
+
+      .quote-text {
         font-family: BodyFont;
         margin-top: 80px;
         font-size: 20px;
@@ -334,27 +386,91 @@
         text-shadow: 1px 1px 2px #2B2B2B;
       }
 
-      .factstitle {
-        background-image: url("css/images/a-history-background.svg");
-        background-repeat: no-repeat;
-        background-size: 100% 100%;
-        min-height: 170px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        opacity: 0.7;
-        margin-bottom: -60px;
-      }
+     .factstitle {
+  background-image: url("css/images/a-history-background.svg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  aspect-ratio: 1200 / 170;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-left: 10.8%;
+  opacity: 0.9;
+}
 
       .factstitle h2 {
         margin: 0;
         color: white;
         text-shadow: 1px 1px 2px #2B2B2B;
+        text-align: left;
+  
       }
 
       .box-text p {
         margin-top: 0;
       }
+      .search{
+      background-image: url("css/images/search-background.svg");
+      background-repeat: no-repeat;
+      justify-content: center;
+      display: block;
+      height: 850px;
+        background-size: contain;
+      padding-left: 130px;
+      padding-top:30px;
+      padding-bottom: 60px;
+      padding-right: 130px;
+      }
+      
+      .niche-controls{
+        display: flex;
+        flex-wrap: wrap;
+        font-family: BodyFont;
+      }
+      
+      #album-search{
+        font-family: BodyFont;
+      width: 100%;
+      padding: 5px;
+        opacity: 70%;
+      }
+    
+      
+      .filter-buttons{
+        font-family: BodyFont;
+        
+      padding-top: 10px;
+      padding-bottom: 10px;
+        opacity: 70%;
+        gap: 10px;
+      display: flex;
+        flex-wrap: wrap;
+      }
+      .filter-btn, #clear-filters{
+        font-family: BodyFont;
+        padding:5px;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+      .filter-btn:hover, #clear-filters:hover {
+        background-color: #81A1CB;
+        
+      }
+      
+  
+      .album-table{
+        font-family: BodyFont;
+        width: 100%;
+     
+        padding: 15px;
+      }
+      
+      .table-scroll{
+        max-height: 600px;
+        overflow-y: auto;
+      }
+      
     </style>
     <title>A Guide to Downtempo</title>
   </head>
@@ -367,6 +483,7 @@
             <li><a href="#home">about</a></li>
             <li><a href="#topsix">the top 6</a></li>
             <li><a href="#facts">facts</a></li>
+            <li><a href="#niche">niche</a></li>
           </ul>
         </nav>
       </div>
@@ -377,25 +494,26 @@
         <div class="container">
           <h1>downtempo</h1>
           <div class="h3home"> a guide and facts </div>
-          <div class="textbox1"> <div class="quote-text">
-            
-            Downtempo (or downbeat) is a broad label for electronic music that features an atmospheric sound and slower beats than would typically be found in dance music (downtempo tracks are usually around 90 BPM). Examples of downtempo subgenres include trip hop, ambient house, chillwave, psybient and lofi hip-hop. <i>(wikipedia) </i>
+          <div class="textbox1">
+            <div class="quote-text">
 
-          </div>
+              Downtempo (or downbeat) is a broad label for electronic music that features an atmospheric sound and slower beats than would typically be found in dance music (downtempo tracks are usually around 90 BPM). Examples of downtempo subgenres include trip hop, ambient house, chillwave, psybient and lofi hip-hop. <i>(wikipedia) </i>
+
+            </div>
           </div>
         </div>
       </section>
-     
+
 
       <section id="topsix">
         <div class="container">
           <div class="textbox2">
             <div class="mp3holder">
               <div class="card" id="player1">
-                 <audio id="mezzanine" preload="none">
+                <audio id="mezzanine" preload="none">
                   <source src="css/audio/Teardrop.mp3" type="audio/mpeg">
-                    </audio>
-                
+                </audio>
+
                 <div class="circles circle1">
                   <img src="css/images/mp1-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
@@ -408,27 +526,27 @@
                 <div class="box-text">
                   <h2>my top six picks</h2>
                   <h4>
-                 these are iconic and genre-defining downtempo records everyone should hear. these albums represent the diversity of the downtempo genre <i><u>hint: click players</u></i>
+                    these are iconic downtempo records everyone should hear, they represent the diversity of the downtempo genre <small><i><u>hint: click players</u></i> </small>
                   </h4>
                 </div>
               </div>
-              
+
               <div class="card" id="player2">
                 <audio id="Kiss-Of-Life" preload="none">
-                <source src="css/audio/kissoflife.mp3" type="audio/mpeg">
+                  <source src="css/audio/kissoflife.mp3" type="audio/mpeg">
                 </audio>
-                                                                                 
+
                 <div class="circles circle2">
-                  <img src="css/images/mp2-circles.svg"  alt="circles correlating to the colors of album color">
+                  <img src="css/images/mp2-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
                 <img class="player" src="css/images/mp2.svg" alt="a mp3 player of Love Deluxe by Sade" onclick="toggleAudio('Kiss-Of-Life')">
               </div>
 
-              
+
               <div class="card" id="player3">
-                <audio id="Glory-Box" preload="none"> 
-                <source src="css/audio/glorybox.mp3" type="audio/mpeg">
-                
+                <audio id="Glory-Box" preload="none">
+                  <source src="css/audio/glorybox.mp3" type="audio/mpeg">
+
                 </audio>
                 <div class="circles circle3">
                   <img src="css/images/mp3-circles.svg" alt="circles correlating to the colors of album color">
@@ -438,9 +556,9 @@
 
               <div class="card" id="player4">
                 <audio id="Sexy-Boy" preload="none">
-                <source src="css/audio/sexy-boy.mp3" type="audio/mpeg">
+                  <source src="css/audio/sexy-boy.mp3" type="audio/mpeg">
                 </audio>
-    
+
                 <div class="circles circle4">
                   <img src="css/images/mp4-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
@@ -448,22 +566,22 @@
               </div>
 
               <div class="card" id="player5">
-              <audio id="Bocanada" preload="none">
-              <source src="css/audio/bocanada.mp3" type="audio/mpeg">
+                <audio id="Bocanada" preload="none">
+                  <source src="css/audio/bocanada.mp3" type="audio/mpeg">
                 </audio>
                 <div class="circles circle5">
                   <img src="css/images/mp5-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
                 <img class="player" src="css/images/mp5.svg" alt="a mp3 player of Bocanada by Gustavo Cerati" onclick="toggleAudio('Bocanada')">
               </div>
-         
-                                                                                                     
 
-         <div class="card" id="player6">
+
+
+              <div class="card" id="player6">
                 <audio id="Destiny" preload="none">
-                <source src="css/audio/destiny.mp3" type="audio/mpeg">
+                  <source src="css/audio/destiny.mp3" type="audio/mpeg">
                 </audio>
-            <div class="circles circle6">
+                <div class="circles circle6">
                   <img src="css/images/mp6-circles.svg" alt="circles correlating to the colors of album color">
                 </div>
                 <img class="player" src="css/images/mp6.svg" alt="a mp3 player of Simple things by Zero7" onclick="toggleAudio('Destiny')">
@@ -472,38 +590,105 @@
           </div>
         </div>
       </section>
+       <section id="niche">
+        <div class="container">
+        <div class="search">
+
+    <div class="niche-controls">
+    <div class="table-scroll">
       
+      </div>
+      <label for="album-search">search albums</label>
+      <input type="search" id="album-search" placeholder="title, artist or descriptor">
+
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active" data-filter="all">all</button>
+        <button type="button" class="filter-btn" data-filter="nocturnal">nocturnal</button>
+        <button type="button" class="filter-btn" data-filter="atmospheric">atmospheric</button>
+        <button type="button" class="filter-btn" data-filter="sensual">sensual</button>
+        <button type="button" class="filter-btn" data-filter="melancholic">melancholic</button>
+        <button type="button" class="filter-btn" data-filter="female-vocalist">female vocalist</button>
+        <button type="button" class="filter-btn" data-filter="sampling">sampling</button>
+         <button type="button" id="clear-filters">clear</button>
+      </div>
+
+     
+    </div>
+
+    <table class="album-table">
+     
+      <thead>
+        <tr>
+          <th scope="col">cover</th>
+          <th scope="col">album</th>
+          <th scope="col">artist</th>
+          <th scope="col">year</th>
+          <th scope="col">descriptors</th>
+        </tr>
+      </thead>
+      <tbody>
+                <table class="album-table">
+                  <caption>Downtempo albums you can search and filter by descriptor</caption>
+                <thead>
+              <tr>
+              <th scope="col">cover</th>
+              <th scope="col">album</th>
+              <th scope="col">artist</th>
+              <th scope="col">year</th>
+              <th scope="col">descriptors</th>
+            </tr>
+              </thead>
+          <tbody id="album-rows"></tbody>
+        </table>
+              </tbody>
+            </table>
+
+    <p id="no-results" hidden>no albums match that search.</p>
+  </div>
+  </div>
+</section>
+    
+
       <section id="facts">
         <div class="container">
-        <div class="factstitle">
+          <div class="facts-wrapper">
+
+          <div class="factstitle">
             <h2> facts 4 u</h2>
           </div>
           <div class="textbox4">
             <div class="factsgrid">
               <div>
                 <h3>characteristics</h3>
-                <p>Atmospheric sound: artists focus more on layered sounds and mood than on catchy melodies or riffs
-                  Slow beats: songs typically feature beats around 90 BPM
-                  Gentle melodies: artists typically include more melodic phrases than straightforward ambient music<i>(wikipedia)</i></p>
-                <img src="css/images/massiveattack.png" alt="a image of downtempo band Massive Attack">
+                <p><i><u>atmospheric sound:</u></i> artists focus more on layered sounds and mood than melodies or riffs
+                  <i><u>slow beats:</u></i> songs typically feature beats around 90 bpm, in order to curate a moody vibe
+                  <i><u>Gentle melodies:</u></i> artists typically include more melodic phrases than the simplicity of ambient music<i>(wikipedia)</i> <i><U> origins</U></i> mid-to-late 1980s, UK.
+                 </p>
+                <figure class="massiveattack-figure">
+                  <img src="css/images/massiveattack.svg" alt="Image of downtempo band Massive Attack">
+                  <figcaption>Massive Attack, pioneers of the bristol sound.</figcaption>
+                </figure>
               </div>
               <div>
                 <h3>meet my mom: bristol sound</h3>
                 <p>Downtempo emerged from the uk's late-1980s bristol sound, which developed a slow, psychedelic fusion of hip-hop with electronic music known as "trip hop" and birthed artists such as Massive Attack, Portishead, and Tricky. The 1990s brought on a wave of slower paced music which was played throughout chillout rooms—the relaxation sections of the clubs or dedicated sections at electronic music events <i>(wikipedia)</i></p>
               </div>
               <div>
-                <h3>looking to warm up?</h3>
-                <p>Downtempo music and beats are classically used as “warm up” or “wind down” music in dj sets, and clubs.<i>(wikipedia)</i> Looking to chill out? put some downtempo on</p>
+                <h3>wanna warm up?</h3>
+                <p>Downtempo music and beats are classically used as “warm up” or “wind down” music in dj sets, and clubs.<i>(wikipedia)</i> Looking to chill out? put downtempo on</p> <h3> influence</h3>
+                <p> Downtempo has left a clear mark on music. Its influence is especially strong in electronic music, producers borrow the laid-back beats and lush soundscapes to create chillout, trip hop, and ambient tracks.<i>(House Of Tracks)</i>
+
+</p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+            </div>
 
-      <section id="niche">
-        <div class="container">
-          <h2> niche</h2>
-        </div>
+          <a href="https://note.com/soundwitches/n/nbab98b26d623?hl=en" target="_blank" rel="noopener" class="facts-decoration" title="visit for more info">
+            <img src="css/images/musicrecord.png" alt="a graphic of a record with musical notes" width="200" height="200">
+          </a>
+
+        </div>   
+      </div>    
       </section>
     </main>
 
@@ -513,20 +698,47 @@
       </div>
     </footer>
     <script>
-    
-   
-      
-    function toggleAudio(audioID){
-    console.log("clicked")
-    let x= document.getElementById(audioID);
-     if (x.paused ) {
-       x.play();
-      
-     } else{
-       x.pause();
-     }
-       
-     }
+      function toggleAudio (audioID) {
+        console.log("clicked")
+        let x = document.getElementById(audioID);
+        if (x.paused) {
+          x.play();
+
+        } else {
+          x.pause();
+        }
+
+      }
+      const albums = [
+  { cover: "mezzanine.jpg", title: "Mezzanine", artist: "Massive Attack", year: 1998,
+    descriptors: ["nocturnal", "atmospheric", "sampling"] },
+  { cover: "love-deluxe.jpg", title: "Love Deluxe", artist: "Sade", year: 1992,
+    descriptors: ["sensual", "female-vocalist"] },
+  { cover: "dummy.jpg", title: "Dummy", artist: "Portishead", year: 1994,
+    descriptors: ["melancholic", "nocturnal", "female-vocalist"] },
+  { cover: "moon-safari.jpg", title: "Moon Safari", artist: "Air", year: 1998,
+    descriptors: ["atmospheric", "sensual"] },
+  { cover: "bocanada.jpg", title: "Bocanada", artist: "Gustavo Cerati", year: 1999,
+    descriptors: ["atmospheric", "sampling"] },
+  { cover: "simple-things.jpg", title: "Simple Things", artist: "Zero 7", year: 2001,
+    descriptors: ["sensual", "female-vocalist"] }
+];
+
+const tbody = document.getElementById("album-rows");
+
+albums.forEach(function (album) {
+  const row = document.createElement("tr");
+  row.dataset.descriptors = album.descriptors.join(" ");
+  row.innerHTML = `
+    <td><img src="album-coversx/${album.cover}" width="80" height="80"
+         alt="Cover of ${album.title} by ${album.artist}"></td>
+    <td>${album.title}</td>
+    <td>${album.artist}</td>
+    <td>${album.year}</td>
+    <td>${album.descriptors.join(", ").replaceAll("-", " ")}</td>
+  `;
+  tbody.appendChild(row);
+}); /* ai generated */
     </script>
   </body>
 </html>
