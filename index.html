@@ -273,12 +273,14 @@
         grid-column: 4;
         grid-row: 2;
       }
-
-     #box2 {
+#box2 {
   display: grid;
   grid-column: 2 / 4;
   grid-row: 1;
+  min-width: 0;
+  overflow: hidden;          /* ai assisted safety net as i kept having trouble with this text: nothing can poke out */
 }
+
 
       #box2 img {
         display: block;
@@ -292,23 +294,38 @@
         margin-top: 0;
       }
 
-        .box-text {
-        position: static;
-        align-self: center;
-        z-index: 2;
-      }
+      .box-text {
+  position: static;
+  align-self: center;
+  justify-self: center;
+  width: 100%;
+  max-width: 100%;
+  padding: 10px 60px;        
+  text-align: center;
+  overflow-wrap: anywhere;
+  z-index: 2;
+}
       /* ai assisted with this as i was placing it manually and it was being warped when resizing browser*/
       #box2 > * {
   grid-area: 1 / 1;
 }
 
 
-      .box-text h2,
-      .box-text h4 {
-        
-        color: white;
-        text-shadow: 1px 1px 2px #2B2B2B;
-      }
+    .box-text h2 {
+ 
+  line-height: 1.15;
+  margin: 0 0 8px;
+  color: white;
+  text-shadow: 1px 1px 2px #2B2B2B;
+}
+
+.box-text h4 {
+ 
+  line-height: 1.5;
+  margin: 0;
+  color: white;
+  text-shadow: 1px 1px 2px #2B2B2B;
+}
 
      /*-- SEARCH NICHE --*/
       .search {
