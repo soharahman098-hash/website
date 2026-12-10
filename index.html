@@ -2,21 +2,20 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
+    <title>A Guide to Downtempo</title>
     <style>
       * {
         box-sizing: border-box;
       }
-
+/*learned from w3 schools */
       @font-face {
         font-family: MyFont;
         src: url('css/fonts/DOTMATRI.TTF');
-        /*learned from w3 schools*/
       }
 
       @font-face {
         font-family: BodyFont;
         src: url('css/fonts/milkman.ttf');
-          /*learned from w3 schools*/
       }
 
       body {
@@ -24,35 +23,97 @@
         min-height: 100vh;
         background-color: #dce6f0;
         background-image: url('css/images/background-pic.svg');
-        /*learned from w3 schools*/
         background-size: cover;
         background-repeat: no-repeat;
-        /*learned from w3 schools*/
         background-attachment: fixed;
         font-family: Arial, sans-serif;
       }
-
 
       .container {
         display: block;
         width: 100%;
         max-width: 1200px;
         margin: 0 auto;
-
       }
-
+/* learned gradient from w3 schools*/
       header {
-        position: sticky; 
+        position: sticky;
+        top: 0;
+        z-index: 100;
         background: linear-gradient(180deg, #e8e8e8 0%, #b0b0b0 100%);
       }
 
-      p {
-        font-family: BodyFont;
-        font-size: 15px;
-        line-height: 2;
-        word-spacing: 3px; /* w3 schools*/
+      section {
+        padding: 20px 0;
       }
 
+      /* ---------- text ---------- */
+      p {
+        font-family: BodyFont, Arial, sans-serif;
+        font-size: 15px;
+        line-height: 2;
+        word-spacing: 3px;
+      }
+
+      h1 {
+        font-family: MyFont, monospace;
+        color: white;
+        font-size: 100px;
+        text-align: center;
+        text-shadow: 1px 1px 10px #00044D;
+      }
+
+      h2 {
+        font-family: MyFont, monospace;
+        color: #001878;
+        font-size: 65px;
+        text-align: center;
+        text-shadow: 1px 1px 4px #A3A3A3;
+      }
+
+      h3 {
+        font-size: 50px;
+        color: white;
+        font-family: BodyFont, Arial, sans-serif;
+        text-align: center;
+        text-shadow: 1px 1px 5px #00032E;
+      }
+
+      h4 {
+        font-size: 15px;
+        font-family: BodyFont, Arial, sans-serif;
+        text-align: center;
+      }
+
+      .h3home {
+        font-size: 30px;
+        color: white;
+        font-family: MyFont, monospace;
+        text-align: center;
+        text-shadow: 1px 1px 10px #00044D;
+        margin-top: -60px;
+        margin-bottom: 40px;
+      }
+
+      /* ---------- links (link, visited, hover, active) ---------- */
+      a:link {
+        color: #001878;
+      }
+
+      a:visited {
+        color: #4b2a8a;
+      }
+
+      a:hover {
+        color: #0a5bd6;
+        text-decoration: underline;
+      }
+
+      a:active {
+        color: #c55c5c;
+      }
+
+      /* ---------- navbar ---------- */
       .navbar {
         display: flex;
         justify-content: space-between;
@@ -61,7 +122,6 @@
 
       .navbar ul {
         display: flex;
-        /*learned from ai*/
         gap: 32px;
         list-style: none;
         margin: 0;
@@ -75,7 +135,6 @@
         text-decoration: none;
       }
 
-
       .navbar a:link {
         color: black;
       }
@@ -86,61 +145,16 @@
 
       .navbar a:hover {
         color: white;
+        text-decoration: none;
       }
 
       .navbar a:active {
         color: #0033aa;
       }
 
-      h1{ font-family: MyFont, monospace;
-        color: white;
-        font-size: 100px;
-        text-align: center;
-        text-shadow: 1px 1px 10px #00044D;
-        
-      }
-      h2 {
-        font-family: MyFont, monospace;
-        color: #001878;
-        font-size: 65px;
-        text-align: center;
-        text-shadow: 1px 1px 4px #A3A3A3;
-      }
-
-      h3 {
-        font-size: 50px;
-        color: white;
-        font-family: BodyFont;
-        text-align: center;
-        text-shadow: 1px 1px 5px #00032E;
-
-      }
-
-      .h3home {
-        font-size: 30px;
-        color: white;
-        font-family: MyFont;
-        text-align: center;
-        text-shadow: 1px 1px 10px #00044D;
-        margin-top: -60px;
-        margin-bottom: 40px;
-      }
-
-      h4 {
-        font-size: 15px;
-        font-family: BodyFont;
-        text-align: center;
-
-      }
-
-      section {
-        padding: 20px 0;
-      }
-
+      /* ---------- hero ---------- */
       .textbox1 {
         display: flex;
-        opacity: 0.7;
-        /*w3 schools*/
         justify-content: center;
         background-image: url(css/images/blue-box.svg);
         background-size: 1200px 400px;
@@ -149,95 +163,23 @@
         min-height: 400px;
         padding: 60px;
         line-height: 2;
-
-
       }
 
+      .quote-text {
+        font-family: BodyFont, Arial, sans-serif;
+        margin-top: 80px;
+        font-size: 20px;
+        color: white;
+        text-shadow: 2px 1px 12px #00044D;
+      }
+
+      /* ---------- top 6 ---------- */
       .textbox2 {
         background-repeat: no-repeat;
         background-image: url(css/images/mp3-background.svg);
         justify-content: center;
         display: flex;
         min-height: 850px;
-        margin-bottom: 0;
-      }
-
-      .textbox3 {
-        display: block;
-        height: 288px;
-        margin-top: 0px;
-      }
-
-    .textbox4 {
-  background-image: url(css/images/history-text-backing.svg);
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  aspect-ratio: 1200 / 839;
-  padding: 0 10.8%;
-}
-
-
-.textbox4 p {
-  margin-top: -40px;
-  font-size: clamp(11px, 1.25vw, 15px); /*ai helped w clamp*/
-}
-.factsgrid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: 3%;
-}
-
-     
-.factsgrid h3 {
-  font-family: MyFont, Arial, sans-serif;
-  text-align: left;
-  font-size: clamp(22px, 4.2vw, 50px);
-  overflow-wrap: anywhere;
-}
-
-
-      .factsgrid img {
-        width: 100%;
-        height: auto;
-        display: block;
-      }
-      
-      .facts-wrapper {
-      position: relative;
-      }
-
-  .facts-decoration {
-  position: absolute;
-  right: -10%;
-  bottom: -65px;
-  scale: 80%;
-  z-index: 5;
-}
-
-      .facts-decoration img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-      .facts-decoration:hover {
-        transform: scale(1.05);
-      }
-      .massiveattack-figure {
-        margin: 15px 0;
-        width: 100%;
-      }
-
-      .massiveattack-figure img {
-        width: 100%;
-        height: auto;
-        display: block;
-      }
-
-      .massiveattack-figure figcaption {
-        font-family: BodyFont;
-        font-size: 13px;
-        text-align: left;
-        margin-top: 8px;
       }
 
       .mp3holder {
@@ -246,24 +188,10 @@
         grid-template-rows: auto auto;
         column-gap: 60px;
         row-gap: 60px;
-        padding: 60px 60px;
-
+        padding: 60px;
         width: fit-content;
-        height: fit-content;
         margin: 0 auto;
         align-self: flex-start;
-      }
-
-
-
-      .circles {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-
-        z-index: -1;
-        pointer-events: none;
-
       }
 
       .card {
@@ -274,44 +202,22 @@
         transform: translateX(-5px);
       }
 
-      .player-text {
-        margin-top: 0px;
-        text-align: center;
-        width: 100%;
+      .circles {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        z-index: -1;
+        pointer-events: none;
       }
 
       .player {
         display: block;
+        cursor: pointer;
+        transition: transform 0.25s ease;
       }
 
       .player:hover {
         transform: scale(1.05);
-      }
-
-      #box2 {
-        position: relative;
-        grid-column: 2 / 4;
-        grid-row: 1;
-        width: 100%;
-      }
-
-
-      .box-text {
-        position: absolute;
-        top: -20;
-        left: 0;
-        width: 100%;
-        text-align: center;
-        z-index: 2;
-        padding: 5px 10px;
-
-      }
-
-      #box2 img {
-        display: block;
-        width: 100%;
-        min-width: 0;
-        overflow: hidden;
       }
 
       .circle1 {
@@ -331,18 +237,12 @@
       }
 
       .circle5 {
-        transform: translate(-51%, -52%)
+        transform: translate(-51%, -52%);
       }
 
       .circle6 {
         transform: translate(-50%, -55%);
       }
-
-      .description {
-        text-align: center;
-        grid-row: 2;
-      }
-
 
       #player1 {
         grid-column: 1;
@@ -374,138 +274,263 @@
         grid-row: 2;
       }
 
+     #box2 {
+  display: grid;
+  grid-column: 2 / 4;
+  grid-row: 1;
+}
+
+      #box2 img {
+        display: block;
+        width: 100%;
+        min-width: 0;
+      }
+
+      .textbox3 {
+        display: block;
+        height: 288px;
+        margin-top: 0;
+      }
+
+        .box-text {
+        position: static;
+        align-self: center;
+        z-index: 2;
+      }
+      /* ai assisted with this as i was placing it manually and it was being warped when resizing browser*/
+      #box2 > * {
+  grid-area: 1 / 1;
+}
+
+
       .box-text h2,
-      h4 {
+      .box-text h4 {
+        padding-left: 50px;
+        padding-right: 50px;
         margin-bottom: 5px;
         color: white;
         text-shadow: 1px 1px 2px #2B2B2B;
       }
 
-      .quote-text {
-        font-family: BodyFont;
-        margin-top: 80px;
-        font-size: 20px;
-        color: white;
-        text-shadow: 2px 1px 12px #00044D;
-        
-       
+     /*-- SEARCH NICHE --*/
+      .search {
+        background-image: url("css/images/search-background.svg");
+        background-repeat: no-repeat;
+        background-size: contain;
+        display: block;
+        height: 850px;
+        padding: 30px 130px 60px 130px;
       }
 
-     .factstitle {
-  background-image: url("css/images/a-history-background.svg");
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  aspect-ratio: 1200 / 170;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  padding-left: 10.8%;
-}
+      .niche-controls {
+        display: flex;
+        flex-wrap: wrap;
+        font-family: BodyFont, Arial, sans-serif;
+      }
+
+      #album-search {
+        font-family: BodyFont, Arial, sans-serif;
+        width: 100%;
+        padding: 5px;
+        background-color: rgba(255, 255, 255, 0.7);
+        border: 1px solid #8a8a8a;
+      }
+
+      .filter-buttons {
+        font-family: BodyFont, Arial, sans-serif;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+      }
+
+      .filter-btn {
+        background: linear-gradient(180deg, #FFFFFF 0%, #b0b0b0 100%);
+        font-family: MyFont, monospace;
+        font-size: 18px;
+        padding: 5px 5px;
+        border-radius: 30px;
+        cursor: pointer;
+      }
+
+      #clear-filters {
+        background: linear-gradient(180deg, #FFFFFF 0%, #b0b0b0 100%);
+        font-family: BodyFont, Arial, sans-serif;
+        font-size: 15px;
+        border-radius: 30px;
+        cursor: pointer;
+      }
+
+      .filter-btn:hover {
+        background: #81A1CB;
+      }
+
+      #clear-filters:hover {
+        background-color: #C55C5C;
+      }
+
+     
+      .filter-btn.active {
+        background: #4a6fb5;
+        color: white;
+      }
+
+      .filter-btn.active:hover {
+        background: #3b5c9a;
+      }
+
+      .table-scroll {
+        margin-top: 30px;
+        margin-bottom: 20px;
+        max-height: 600px;
+        overflow-y: auto;
+      }
+
+      .album-table {
+        font-family: BodyFont, Arial, sans-serif;
+        width: 100%;
+        margin-top: 5px;
+        border-collapse: collapse;
+      }
+
+      .album-table caption {
+        text-align: left;
+        padding: 5px 10px;
+      }
+
+      .album-table th,
+      .album-table td {
+        padding: 10px;
+      
+        font-size: 18px;
+        text-align: left;
+        vertical-align: middle;
+      }
+
+      .album-table th {
+       background-image: url("css/images/album-table-background.png");
+        padding: 5px;
+      background-repeat: no-repeat;
+      
+
+        position: sticky;
+        top: 0;
+        
+      }
+
+      .album-table td.album-title {
+        font-family: MyFont, monospace;
+        font-weight: normal;
+        font-size: 22px;
+      }
+
+      .album-table img {
+        display: block;
+        width: 100px;
+        height: auto;
+      }
+
+      .album-table tr[hidden] {
+        display: none;
+      }
+
+      #no-results {
+        text-align: center;
+      }
+
+   
+      .facts-wrapper {
+        position: relative;
+      }
+
+      .factstitle {
+        background-image: url("css/images/a-history-background.svg");
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        aspect-ratio: 1200 / 170;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding-left: 10.8%;
+      }
 
       .factstitle h2 {
         margin: 0;
         color: white;
         text-shadow: 1px 1px 2px #2B2B2B;
         text-align: left;
-  
       }
 
-      .box-text p {
-        margin-top: 0;
+      .textbox4 {
+        background-image: url(css/images/history-text-backing.svg);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        aspect-ratio: 1200 / 839;
+        padding: 0 10.8%;
       }
-      .search{
-      background-image: url("css/images/search-background.svg");
-      background-repeat: no-repeat;
-      justify-content: center;
-      display: block;
-      height: 850px;
-        background-size: contain;
-      padding-left: 130px;
-      padding-top:30px;
-      padding-bottom: 60px;
-      padding-right: 130px;
+
+      .textbox4 p {
+        margin-top: -40px;
+        font-size: clamp(11px, 1.25vw, 15px);
       }
-      
-      .niche-controls{
-        display: flex;
-        flex-wrap: wrap;
-        font-family: BodyFont;
+
+      .factsgrid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        column-gap: 3%;
       }
-      
-      #album-search{
-        font-family: BodyFont;
-      width: 100%;
-      padding: 5px;
-        opacity: 70%;
+
+      .factsgrid h3 {
+        font-family: MyFont, Arial, sans-serif;
+        text-align: left;
+        font-size: clamp(22px, 4.2vw, 50px);
+        overflow-wrap: anywhere;
       }
-    
-      
-      .filter-buttons{
-        font-family: BodyFont;
-      
-      
-      padding-top: 10px;
-      padding-bottom: 10px;
-        opacity: 70%;
-        gap: 10px;
-      display: flex;
-        flex-wrap: wrap;
-      }
-      .filter-btn{
-         background: linear-gradient(180deg, #FFFFFF 0%, #b0b0b0 100%);
-        font-family: MyFont;
-        font-size: 18px;
-        padding:5px;
-        border-radius: 30px;
-        cursor: pointer;
-        
-      }
-      .filter-btn.active {
-      color: blue;
-}
-      
-      #clear-filters{
-        font-family: BodyFont;
-        padding:5px;
-        border-radius: 5px;
-        cursor: pointer;
-      }
-      #clear-filters:hover{
-          background-color: #C55C5C;
-      }
-      .filter-btn:hover {
-        background-color: #81A1CB;
-        
-      }
-      
-  
-      .album-table{
-        font-family: BodyFont;
+
+      .massiveattack-figure {
+        margin: 15px 0;
         width: 100%;
-        margin-top: 5px;
+      }
+
+      .massiveattack-figure img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .massiveattack-figure figcaption {
+        font-family: BodyFont, Arial, sans-serif;
+        font-size: 13px;
+        text-align: left;
+        margin-top: 8px;
+      }
+
+      .facts-decoration {
+        position: absolute;
+        right: -10%;
+        bottom: -65px;
+        scale: 80%;
+        z-index: 5;
+        transition: transform 0.25s ease;
+      }
+
+      .facts-decoration img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .facts-decoration:hover {
+        transform: scale(1.05);
+      }
+
       
+      footer {
+        text-align: center;
       }
-      .album-table th, td{
-      padding: 10px;
-      font-size: 18px;
-        
-      }
-      .album-table td:nth-child(2) {
-     font-size: 20px;
-      font-display: 
-      }
-      
-      .table-scroll{
-        
-      margin-top: 30px;
-      margin-bottom: 40px;
-        max-height: 600px;
-        overflow-y: auto;
-      }
-      
     </style>
-    <title>A Guide to Downtempo</title>
   </head>
   <body>
     <header>
@@ -515,51 +540,49 @@
           <ul>
             <li><a href="#home">about</a></li>
             <li><a href="#topsix">the top 6</a></li>
-            <li><a href="#facts">facts</a></li>
             <li><a href="#niche">niche</a></li>
+            <li><a href="#facts">facts</a></li>
           </ul>
         </nav>
       </div>
     </header>
 
     <main>
+      <!-- HERO -->
       <section id="home">
         <div class="container">
           <h1>downtempo</h1>
-          <div class="h3home"> a guide and facts </div>
+          <div class="h3home">a guide and facts</div>
           <div class="textbox1">
             <div class="quote-text">
-
-              Downtempo (or downbeat) is a broad label for electronic music that features an atmospheric sound and slower beats than would typically be found in dance music (downtempo tracks are usually around 90 BPM). Examples of downtempo subgenres include trip hop, ambient house, chillwave, psybient and lofi hip-hop. <i>(wikipedia) </i>
-
+              Downtempo (or downbeat) is a broad label for electronic music that features an atmospheric sound and slower beats than would typically be found in dance music (downtempo tracks are usually around 90 BPM). Examples of downtempo subgenres include trip hop, ambient house, chillwave, psybient and lofi hip-hop. <i>(wikipedia)</i>
             </div>
           </div>
         </div>
       </section>
 
-
+      <!-- TOP 6 -->
       <section id="topsix">
         <div class="container">
           <div class="textbox2">
             <div class="mp3holder">
+
               <div class="card" id="player1">
                 <audio id="mezzanine" preload="none">
                   <source src="css/audio/Teardrop.mp3" type="audio/mpeg">
                 </audio>
-
                 <div class="circles circle1">
-                  <img src="css/images/mp1-circles.svg" alt="circles correlating to the colors of album color">
+                  <img src="css/images/mp1-circles.svg" alt="">
                 </div>
                 <img class="player" src="css/images/mp1.svg" alt="A mp3 player of Mezzanine by Massive Attack" onclick="toggleAudio('mezzanine')">
               </div>
 
-
               <div id="box2">
-                <img class="textbox3" src="css/images/top-6-back.svg" alt="y2k style background">
+                <img class="textbox3" src="css/images/top-6-back.svg" alt="y2k style blue background">
                 <div class="box-text">
                   <h2>my top six picks</h2>
                   <h4>
-                    these are iconic downtempo records everyone should hear, they represent the diversity of the downtempo genre <small><i><u>hint: click players</u></i> </small>
+                    these are iconic downtempo records everyone should hear, they represent the diversity of the downtempo genre <small><i><u>hint: click players</u></i></small>
                   </h4>
                 </div>
               </div>
@@ -568,34 +591,30 @@
                 <audio id="Kiss-Of-Life" preload="none">
                   <source src="css/audio/kissoflife.mp3" type="audio/mpeg">
                 </audio>
-
                 <div class="circles circle2">
-                  <img src="css/images/mp2-circles.svg" alt="circles correlating to the colors of album color">
+                  <img src="css/images/mp2-circles.svg" alt="">
                 </div>
-                <img class="player" src="css/images/mp2.svg" alt="a mp3 player of Love Deluxe by Sade" onclick="toggleAudio('Kiss-Of-Life')">
+                <img class="player" src="css/images/mp2.svg" alt="A mp3 player of Love Deluxe by Sade" onclick="toggleAudio('Kiss-Of-Life')">
               </div>
-
 
               <div class="card" id="player3">
                 <audio id="Glory-Box" preload="none">
                   <source src="css/audio/glorybox.mp3" type="audio/mpeg">
-
                 </audio>
                 <div class="circles circle3">
-                  <img src="css/images/mp3-circles.svg" alt="circles correlating to the colors of album color">
+                  <img src="css/images/mp3-circles.svg" alt="">
                 </div>
-                <div><img class="player" src="css/images/mp3.svg" alt="a mp3 player of Dummy by Portishead" onclick="toggleAudio('Glory-Box')"></div>
+                <img class="player" src="css/images/mp3.svg" alt="A mp3 player of Dummy by Portishead" onclick="toggleAudio('Glory-Box')">
               </div>
 
               <div class="card" id="player4">
                 <audio id="Sexy-Boy" preload="none">
                   <source src="css/audio/sexy-boy.mp3" type="audio/mpeg">
                 </audio>
-
                 <div class="circles circle4">
-                  <img src="css/images/mp4-circles.svg" alt="circles correlating to the colors of album color">
+                  <img src="css/images/mp4-circles.svg" alt="">
                 </div>
-                <img class="player" src="css/images/mp4.svg" alt="a mp3 player of Moon Safari by Air" onclick="toggleAudio('Sexy-Boy')">
+                <img class="player" src="css/images/mp4.svg" alt="A mp3 player of Moon Safari by Air" onclick="toggleAudio('Sexy-Boy')">
               </div>
 
               <div class="card" id="player5">
@@ -603,111 +622,115 @@
                   <source src="css/audio/bocanada.mp3" type="audio/mpeg">
                 </audio>
                 <div class="circles circle5">
-                  <img src="css/images/mp5-circles.svg" alt="circles correlating to the colors of album color">
+                  <img src="css/images/mp5-circles.svg" alt="">
                 </div>
-                <img class="player" src="css/images/mp5.svg" alt="a mp3 player of Bocanada by Gustavo Cerati" onclick="toggleAudio('Bocanada')">
+                <img class="player" src="css/images/mp5.svg" alt="A mp3 player of Bocanada by Gustavo Cerati" onclick="toggleAudio('Bocanada')">
               </div>
-
-
 
               <div class="card" id="player6">
                 <audio id="Destiny" preload="none">
                   <source src="css/audio/destiny.mp3" type="audio/mpeg">
                 </audio>
                 <div class="circles circle6">
-                  <img src="css/images/mp6-circles.svg" alt="circles correlating to the colors of album color">
+                  <img src="css/images/mp6-circles.svg" alt="">
                 </div>
-                <img class="player" src="css/images/mp6.svg" alt="a mp3 player of Simple things by Zero7" onclick="toggleAudio('Destiny')">
+                <img class="player" src="css/images/mp6.svg" alt="A mp3 player of Simple Things by Zero 7" onclick="toggleAudio('Destiny')">
               </div>
+
             </div>
           </div>
         </div>
       </section>
-       <section id="niche">
+
+      <!-- NICHE: search + filter -->
+      <section id="niche">
         <div class="container">
-        <div class="search">
+          <div class="search">
 
-    <div class="niche-controls">
-     
-      <input type="search" id="album-search" placeholder="title, artist or descriptor">
+            <div class="niche-controls">
+              <input type="search" id="album-search" aria-label="search albums" placeholder="title, artist or descriptor">
 
-      <div class="filter-buttons">
-        <button type="button" class="filter-btn active" data-filter="all">all</button>
-        <button type="button" class="filter-btn" data-filter="nocturnal">nocturnal</button>
-        <button type="button" class="filter-btn" data-filter="atmospheric">atmospheric</button>
-        <button type="button" class="filter-btn" data-filter="comforting">comforting</button>
-        <button type="button" class="filter-btn" data-filter="sensual">sensual</button>
-        <button type="button" class="filter-btn" data-filter="melancholic">melancholic</button>
-        <button type="button" class="filter-btn" data-filter="female-vocalist">female vocalist</button>
-        <button type="button" class="filter-btn" data-filter="sampling">sampling</button>
-         <button type="button" id="clear-filters">clear</button>
-      </div>
-        </div>
+              <div class="filter-buttons">
+                <button type="button" class="filter-btn active" data-filter="all">all</button>
+                <button type="button" class="filter-btn" data-filter="nocturnal">nocturnal</button>
+                <button type="button" class="filter-btn" data-filter="atmospheric">atmospheric</button>
+                <button type="button" class="filter-btn" data-filter="comforting">comforting</button>
+                <button type="button" class="filter-btn" data-filter="sensual">sensual</button>
+                <button type="button" class="filter-btn" data-filter="melancholic">melancholic</button>
+                <button type="button" class="filter-btn" data-filter="female-vocalist">female vocalist</button>
+                <button type="button" class="filter-btn" data-filter="sampling">sampling</button>
+                <button type="button" id="clear-filters">clear</button>
+              </div>
+            </div>
 
-         <div class="table-scroll">
-    
-     
-                <table class="album-table">
+            <div class="table-scroll" tabindex="0">
+              <table class="album-table">
+                <caption>Downtempo albums you can search and filter by descriptor</caption>
                 <thead>
-              <tr>
-              <th scope="col">cover</th>
-              <th scope="col">album</th>
-              <th scope="col">artist</th>
-              <th scope="col">year</th>
-              <th scope="col">descriptors</th>
-            </tr>
-              </thead>
-          <tbody id="album-rows"></tbody>
-        </table>
-           
+                  <tr>
+                    <th scope="col">cover</th>
+                    <th scope="col">album</th>
+                    <th scope="col">artist</th>
+                    <th scope="col">year</th>
+                    <th scope="col">descriptors</th>
+                  </tr>
+                </thead>
+                <tbody id="album-rows"></tbody>
+              </table>
+            </div>
 
+            <p id="no-results" hidden>no albums match that search.</p>
 
-    <p id="no-results" hidden>no albums match that search.</p>
-  </div>
-  </div>
-</section>
-    
+          </div>
+        </div>
+      </section>
 
+      <!-- FACTS -->
       <section id="facts">
         <div class="container">
           <div class="facts-wrapper">
 
-          <div class="factstitle">
-            <h2> facts 4 u</h2>
+            <div class="factstitle">
+              <h2>facts 4 u</h2>
+            </div>
+
+            <div class="textbox4">
+              <div class="factsgrid">
+                <div>
+                  <h3>characteristics</h3>
+                  <p>
+                    <i><u>atmospheric sound:</u></i> artists focus more on layered sounds and mood than melodies or riffs
+                    <i><u>slow beats:</u></i> songs typically feature beats around 90 bpm, in order to curate a moody vibe
+                    <i><u>gentle melodies:</u></i> artists typically include more melodic phrases than the simplicity of ambient music <i>(wikipedia)</i>
+                    <i><u>origins:</u></i> mid-to-late 1980s, UK.
+                  </p>
+                  <figure class="massiveattack-figure">
+                    <img src="css/images/massiveattack.svg" alt="Image of downtempo band Massive Attack">
+                    <figcaption>Massive Attack, pioneers of the Bristol sound.</figcaption>
+                  </figure>
+                </div>
+
+                <div>
+                  <h3>meet my mom: bristol sound</h3>
+                  <p>Downtempo emerged from the UK's late-1980s Bristol sound, which developed a slow, psychedelic fusion of hip-hop with electronic music known as "trip hop" and birthed artists such as Massive Attack, Portishead, and Tricky. The 1990s brought on a wave of slower paced music which was played throughout chillout rooms—the relaxation sections of the clubs or dedicated sections at electronic music events. <i>(wikipedia)</i></p>
+                </div>
+
+                <div>
+                  <h3>wanna warm up?</h3>
+                  <p>Downtempo music and beats are classically used as “warm up” or “wind down” music in DJ sets and clubs. <i>(wikipedia)</i> Looking to chill out? Put downtempo on.</p>
+                  <h3>influence</h3>
+                  <p>Downtempo has left a clear mark on music. Its influence is especially strong in electronic music, where producers borrow the laid-back beats and lush soundscapes to create chillout, trip hop, and ambient tracks. <i>(House Of Tracks)</i></p>
+                </div>
+              </div>
+            </div>
+            
+
+            <a href="https://note.com/soundwitches/n/nbab98b26d623?hl=en" target="_blank" rel="noopener" class="facts-decoration" title="visit for more info">
+              <img src="css/images/musicrecord.png" alt="a graphic of a record with musical notes" width="200" height="200">
+            </a>
+
           </div>
-          <div class="textbox4">
-            <div class="factsgrid">
-              <div>
-                <h3>characteristics</h3>
-                <p><i><u>atmospheric sound:</u></i> artists focus more on layered sounds and mood than melodies or riffs
-                  <i><u>slow beats:</u></i> songs typically feature beats around 90 bpm, in order to curate a moody vibe
-                  <i><u>Gentle melodies:</u></i> artists typically include more melodic phrases than the simplicity of ambient music<i>(wikipedia)</i> <i><U> origins</U></i> mid-to-late 1980s, UK.
-                 </p>
-                <figure class="massiveattack-figure">
-                  <img src="css/images/massiveattack.svg" alt="Image of downtempo band Massive Attack">
-                  <figcaption>Massive Attack, pioneers of the bristol sound.</figcaption>
-                </figure>
-              </div>
-              <div>
-                <h3>meet my mom: bristol sound</h3>
-                <p>Downtempo emerged from the uk's late-1980s bristol sound, which developed a slow, psychedelic fusion of hip-hop with electronic music known as "trip hop" and birthed artists such as Massive Attack, Portishead, and Tricky. The 1990s brought on a wave of slower paced music which was played throughout chillout rooms—the relaxation sections of the clubs or dedicated sections at electronic music events <i>(wikipedia)</i></p>
-              </div>
-              <div>
-                <h3>wanna warm up?</h3>
-                <p>Downtempo music and beats are classically used as “warm up” or “wind down” music in dj sets, and clubs.<i>(wikipedia)</i> Looking to chill out? put downtempo on</p> <h3> influence</h3>
-                <p> Downtempo has left a clear mark on music. Its influence is especially strong in electronic music, producers borrow the laid-back beats and lush soundscapes to create chillout, trip hop, and ambient tracks.<i>(House Of Tracks)</i>
-
-</p>
-              </div>
-            </div>
-            </div>
-
-          <a href="https://note.com/soundwitches/n/nbab98b26d623?hl=en" target="_blank" rel="noopener" class="facts-decoration" title="visit for more info">
-            <img src="css/images/musicrecord.png" alt="a graphic of a record with musical notes" width="200" height="200">
-          </a>
-
-        </div>   
-      </div>    
+        </div>
       </section>
     </main>
 
@@ -716,117 +739,258 @@
         <p>Contact: <a href="mailto:s258rahm@uwaterloo.ca">s258rahm@uwaterloo.ca</a></p>
       </div>
     </footer>
+
     <script>
+      /* w3 school helped with audio and ai helped troubleshoot this very simple java script that took me too long ... */
       function toggleAudio (audioID) {
-        console.log("clicked")
-        let x = document.getElementById(audioID);
-        if (x.paused) {
-          x.play();
-
+        const clip = document.getElementById(audioID);
+        document.querySelectorAll("audio").forEach(function (a) {
+          if (a !== clip) a.pause();
+        });
+        if (clip.paused) {
+          clip.play().catch(function (err) {
+            console.log(err);
+          });
         } else {
-          x.pause();
+          clip.pause();
         }
-
       }
-     const albums = [
-  { cover: "saintettienne-foxbasealpha.webp", title: "Foxbase Alpha", artist: "Saint Etienne", year: 1991, descriptors: ["sensual", "female-vocalist"] },
-  { cover: "moby-play.webp", title: "Play", artist: "Moby", year: 1999, descriptors: ["atmospheric", "sampling"] },
-  { cover: "guitar-sunkissed.webp", title: "Sunkissed", artist: "Guitar", year: "2000", descriptors: ["atmospheric"] },
-  { cover: "aya-strangeflower.webp", title: "Strange Flower", artist: "Aya", year: "2004", descriptors: ["atmospheric", "comforting"] },
-  { cover: "royskopp-melodyam.webp", title: "Melody A.M.", artist: "Röyksopp", year: 2001, descriptors: ["atmospheric"] },
-  { cover: "reiharakami-lust.webp", title: "Lust", artist: "Rei Harakami", year: 2005, descriptors: ["atmospheric"] },
-  { cover: "erikadecasier-lifetime.webp", title: "Lifetime", artist: "Erika de Casier", year: "2025", descriptors: ["sensual", "female-vocalist"] },
-  { cover: "massiveattack-protection.webp", title: "Protection", artist: "Massive Attack", year: 1994, descriptors: ["nocturnal", "atmospheric"] },
-  { cover: "sugarplant-dryfruit.webp", title: "Dry Fruit", artist: "Sugar Plant", year: "2000", descriptors: ["atmospheric","comforting" ,"female-vocalist"] },
-  { cover: "tricky-maxinquaye.webp", title: "Maxinquaye", artist: "Tricky", year: 1995, descriptors: ["nocturnal", "melancholic", "sampling"] },
-  { cover: "fourtet-rounds.webp", title: "Rounds", artist: "Four Tet", year: 2003, descriptors: ["sampling", "atmospheric"] },
-  { cover: "esthero-breathfromanother.webp", title: "Breath from Another", artist: "Esthero", year: 1998, descriptors: ["sensual", "female-vocalist"] },
-  { cover: "massiveattack-bluelines.webp", title: "Blue Lines", artist: "Massive Attack", year: 1991, descriptors: ["nocturnal", "comforting", "sampling"] },
-  { cover: "froufrou-details.webp", title: "Details", artist: "Frou Frou", year: 2002, descriptors: ["female-vocalist", "melancholic"] },
-  { cover: "madonna-rayoflight.webp", title: "Ray of Light", artist: "Madonna", year: 1998, descriptors: ["female-vocalist"] },
-  { cover: "portishead-portishead.webp", title: "Portishead", artist: "Portishead", year: 1997, descriptors: ["melancholic", "nocturnal", "female-vocalist"] },
-  { cover: "gustavocerati-bocanada.webp", title: "Bocanada", artist: "Gustavo Cerati", year: 1999, descriptors: ["atmospheric","nocturnal", "sampling"] },
-  { cover: "fishmans-uchunipponsetagaya.webp", title: "Uchu Nippon Setagaya", artist: "Fishmans", year: 1997, descriptors: ["atmospheric", "melancholic"] },
-  { cover: "boardsofcanada-geogaddi.webp", title: "Geogaddi", artist: "Boards of Canada", year: 2002, descriptors: ["nocturnal", "atmospheric"] },
-  { cover: "boardsofcanada-musichastherighttochildren.webp", title: "Music Has the Right to Children", artist: "Boards of Canada", year: 1998, descriptors: ["atmospheric", "sampling"] },
-  { cover: "portishead-dummy.webp", title: "Dummy", artist: "Portishead", year: 1994, descriptors: ["melancholic", "nocturnal", "female-vocalist"] },
-  { cover: "zero7-whenitfalls.webp", title: "When It Falls", artist: "Zero7", year: 2004, descriptors: ["comforting", "nocturnal", "atmospheric", "female-vocalist"] },
-  { cover: "gaelle-transient.webp", title: "Transient", artist: "Gaelle", year: 2004, descriptors: ["sensual", "nocturnal", "atmospheric", "female-vocalist"] }
-       
-];
 
-const tbody = document.getElementById("album-rows");
+      /* album list, asked ai to create all of the descriptions and format it w year artist etc */
+      const albums = [{
+          cover: "saintettienne-foxbasealpha.webp",
+          title: "Foxbase Alpha",
+          artist: "Saint Etienne",
+          year: 1991,
+          descriptors: ["sensual", "female-vocalist"]
+        },
+        {
+          cover: "moby-play.webp",
+          title: "Play",
+          artist: "Moby",
+          year: 1999,
+          descriptors: ["atmospheric", "sampling"]
+        },
+        {
+          cover: "guitar-sunkissed.webp",
+          title: "Sunkissed",
+          artist: "Guitar",
+          year: 2000,
+          descriptors: ["atmospheric"]
+        },
+        {
+          cover: "aya-strangeflower.webp",
+          title: "Strange Flower",
+          artist: "Aya",
+          year: 2004,
+          descriptors: ["atmospheric", "comforting"]
+        },
+        {
+          cover: "royskopp-melodyam.webp",
+          title: "Melody A.M.",
+          artist: "Röyksopp",
+          year: 2001,
+          descriptors: ["atmospheric"]
+        },
+        {
+          cover: "reiharakami-lust.webp",
+          title: "Lust",
+          artist: "Rei Harakami",
+          year: 2005,
+          descriptors: ["atmospheric"]
+        },
+        {
+          cover: "erikadecasier-lifetime.webp",
+          title: "Lifetime",
+          artist: "Erika de Casier",
+          year: 2025,
+          descriptors: ["sensual", "female-vocalist"]
+        },
+        {
+          cover: "massiveattack-protection.webp",
+          title: "Protection",
+          artist: "Massive Attack",
+          year: 1994,
+          descriptors: ["nocturnal", "atmospheric"]
+        },
+        {
+          cover: "sugarplant-dryfruit.webp",
+          title: "Dry Fruit",
+          artist: "Sugar Plant",
+          year: 2000,
+          descriptors: ["atmospheric", "comforting", "female-vocalist"]
+        },
+        {
+          cover: "tricky-maxinquaye.webp",
+          title: "Maxinquaye",
+          artist: "Tricky",
+          year: 1995,
+          descriptors: ["nocturnal", "melancholic", "sampling"]
+        },
+        {
+          cover: "fourtet-rounds.webp",
+          title: "Rounds",
+          artist: "Four Tet",
+          year: 2003,
+          descriptors: ["sampling", "atmospheric"]
+        },
+        {
+          cover: "esthero-breathfromanother.webp",
+          title: "Breath from Another",
+          artist: "Esthero",
+          year: 1998,
+          descriptors: ["sensual", "female-vocalist"]
+        },
+        {
+          cover: "massiveattack-bluelines.webp",
+          title: "Blue Lines",
+          artist: "Massive Attack",
+          year: 1991,
+          descriptors: ["nocturnal", "comforting", "sampling"]
+        },
+        {
+          cover: "froufrou-details.webp",
+          title: "Details",
+          artist: "Frou Frou",
+          year: 2002,
+          descriptors: ["female-vocalist", "melancholic"]
+        },
+        {
+          cover: "madonna-rayoflight.webp",
+          title: "Ray of Light",
+          artist: "Madonna",
+          year: 1998,
+          descriptors: ["female-vocalist"]
+        },
+        {
+          cover: "portishead-portishead.webp",
+          title: "Portishead",
+          artist: "Portishead",
+          year: 1997,
+          descriptors: ["melancholic", "nocturnal", "female-vocalist"]
+        },
+        {
+          cover: "gustavocerati-bocanada.webp",
+          title: "Bocanada",
+          artist: "Gustavo Cerati",
+          year: 1999,
+          descriptors: ["atmospheric", "nocturnal", "sampling"]
+        },
+        {
+          cover: "fishmans-uchunipponsetagaya.webp",
+          title: "Uchu Nippon Setagaya",
+          artist: "Fishmans",
+          year: 1997,
+          descriptors: ["atmospheric", "melancholic"]
+        },
+        {
+          cover: "boardsofcanada-geogaddi.webp",
+          title: "Geogaddi",
+          artist: "Boards of Canada",
+          year: 2002,
+          descriptors: ["nocturnal", "atmospheric"]
+        },
+        {
+          cover: "boardsofcanada-musichastherighttochildren.webp",
+          title: "Music Has the Right to Children",
+          artist: "Boards of Canada",
+          year: 1998,
+          descriptors: ["atmospheric", "sampling"]
+        },
+        {
+          cover: "portishead-dummy.webp",
+          title: "Dummy",
+          artist: "Portishead",
+          year: 1994,
+          descriptors: ["melancholic", "nocturnal", "female-vocalist"]
+        },
+        {
+          cover: "zero7-whenitfalls.webp",
+          title: "When It Falls",
+          artist: "Zero 7",
+          year: 2004,
+          descriptors: ["comforting", "nocturnal", "atmospheric", "female-vocalist"]
+        },
+        {
+          cover: "gaelle-transient.webp",
+          title: "Transient",
+          artist: "Gaelle",
+          year: 2004,
+          descriptors: ["sensual", "nocturnal", "atmospheric", "female-vocalist"]
+        }
+      ];
 
-albums.forEach(function (album) {
-  const row = document.createElement("tr");
-  row.dataset.descriptors = album.descriptors.join(" ");
-  row.innerHTML = `
-    <td><img src="album-covers/${album.cover}" width="150" height="150"
-         alt="Cover of ${album.title} by ${album.artist}"></td>
-    <td>${album.title}</td>
-    <td>${album.artist}</td>
-    <td>${album.year}</td>
-    <td>${album.descriptors.join(", ").replaceAll("-", " ")}</td>
-  `;
-  tbody.appendChild(row);
-});
-      /* filter + search: ai assisted */
-const searchBox = document.getElementById("album-search");
-const filterBtns = document.querySelectorAll(".filter-btn");
-const clearBtn = document.getElementById("clear-filters");
-const noResults = document.getElementById("no-results");
-const activeFilters = new Set();
+      const tbody = document.getElementById("album-rows");
 
-function updateTable() {
-  const query = searchBox.value.toLowerCase().trim();
-  let visibleCount = 0;
+      albums.forEach(function (album) {
+        const row = document.createElement("tr");
+        row.dataset.descriptors = album.descriptors.join(" ");
+        row.innerHTML = `
+        <td><img src="album-covers/${album.cover}" width="100" height="100"
+             alt="Cover of ${album.title} by ${album.artist}"></td>
+        <td class="album-title">${album.title}</td>
+        <td>${album.artist}</td>
+        <td>${album.year}</td>
+        <td>${album.descriptors.join(", ").replaceAll("-", " ")}</td>
+      `;
+        tbody.appendChild(row);
+      });
 
-  tbody.querySelectorAll("tr").forEach(function (row) {
-    const rowTags = row.dataset.descriptors.split(" ");
-    const matchesSearch = row.textContent.toLowerCase().includes(query);
-    const matchesFilters = Array.from(activeFilters).every(function (tag) {
-      return rowTags.includes(tag);
-    });
+      /* filter + search (ai assisted), a lil bit rusty on my javascript so i asked it to give me the logical steps/outline of a search function and then i filled in the actual doing*/
+      const searchBox = document.getElementById("album-search");
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const clearBtn = document.getElementById("clear-filters");
+      const noResults = document.getElementById("no-results");
+      const activeFilters = new Set();
 
-    const show = matchesSearch && matchesFilters;
-    row.hidden = !show;
-    if (show) visibleCount++;
-  });
+      function updateTable () {
+        const query = searchBox.value.toLowerCase().trim();
+        let visibleCount = 0;
 
-  noResults.hidden = visibleCount > 0;
+        tbody.querySelectorAll("tr").forEach(function (row) {
+          const rowTags = row.dataset.descriptors.split(" ");
+          const matchesSearch = row.textContent.toLowerCase().includes(query);
+          const matchesFilters = Array.from(activeFilters).every(function (tag) {
+            return rowTags.includes(tag);
+          });
+          const show = matchesSearch && matchesFilters;
+          row.hidden = !show;
+          if (show) visibleCount++;
+        });
 
-  filterBtns.forEach(function (btn) {
-    const isAll = btn.dataset.filter === "all";
-    const isActive = isAll
-      ? activeFilters.size === 0
-      : activeFilters.has(btn.dataset.filter);
-    btn.classList.toggle("active", isActive);
-  });
-}
+        noResults.hidden = visibleCount > 0;
 
-filterBtns.forEach(function (btn) {
-  btn.addEventListener("click", function () {
-    const tag = btn.dataset.filter;
-    if (tag === "all") {
-      activeFilters.clear();
-    } else if (activeFilters.has(tag)) {
-      activeFilters.delete(tag);
-    } else {
-      activeFilters.add(tag);
-    }
-    updateTable();
-  });
-});
+        filterBtns.forEach(function (btn) {
+          const isAll = btn.dataset.filter === "all";
+          const isActive = isAll ?
+            activeFilters.size === 0 :
+            activeFilters.has(btn.dataset.filter);
+          btn.classList.toggle("active", isActive);
+        });
+      }
 
-clearBtn.addEventListener("click", function () {
-  activeFilters.clear();
-  searchBox.value = "";
-  updateTable();
-});
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const tag = btn.dataset.filter;
+          if (tag === "all") {
+            activeFilters.clear();
+          } else if (activeFilters.has(tag)) {
+            activeFilters.delete(tag);
+          } else {
+            activeFilters.add(tag);
+          }
+          updateTable();
+        });
+      });
 
-searchBox.addEventListener("input", updateTable);
-updateTable();
-      /* ai assisted */
+      clearBtn.addEventListener("click", function () {
+        activeFilters.clear();
+        searchBox.value = "";
+        updateTable();
+      });
+
+      searchBox.addEventListener("input", updateTable);
+      updateTable();
     </script>
   </body>
 </html>
