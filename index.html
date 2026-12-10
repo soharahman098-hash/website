@@ -461,6 +461,9 @@
         cursor: pointer;
         
       }
+      .filter-btn.active {
+      color: blue;
+}
       
       #clear-filters{
         font-family: BodyFont;
@@ -734,11 +737,11 @@
   { cover: "reiharakami-lust.webp", title: "Lust", artist: "Rei Harakami", year: 2005, descriptors: ["atmospheric"] },
   { cover: "erikadecasier-lifetime.webp", title: "Lifetime", artist: "Erika de Casier", year: "2025", descriptors: ["sensual", "female-vocalist"] },
   { cover: "massiveattack-protection.webp", title: "Protection", artist: "Massive Attack", year: 1994, descriptors: ["nocturnal", "atmospheric"] },
-  { cover: "sugarplant-dryfruit.webp", title: "Dry Fruit", artist: "Sugar Plant", year: "?", descriptors: ["atmospheric", "female-vocalist"] },
+  { cover: "sugarplant-dryfruit.webp", title: "Dry Fruit", artist: "Sugar Plant", year: "2000", descriptors: ["atmospheric","comforting" ,"female-vocalist"] },
   { cover: "tricky-maxinquaye.webp", title: "Maxinquaye", artist: "Tricky", year: 1995, descriptors: ["nocturnal", "melancholic", "sampling"] },
   { cover: "fourtet-rounds.webp", title: "Rounds", artist: "Four Tet", year: 2003, descriptors: ["sampling", "atmospheric"] },
   { cover: "esthero-breathfromanother.webp", title: "Breath from Another", artist: "Esthero", year: 1998, descriptors: ["sensual", "female-vocalist"] },
-  { cover: "massiveattack-bluelines.webp", title: "Blue Lines", artist: "Massive Attack", year: 1991, descriptors: ["nocturnal", "sampling"] },
+  { cover: "massiveattack-bluelines.webp", title: "Blue Lines", artist: "Massive Attack", year: 1991, descriptors: ["nocturnal", "comforting", "sampling"] },
   { cover: "froufrou-details.webp", title: "Details", artist: "Frou Frou", year: 2002, descriptors: ["female-vocalist", "melancholic"] },
   { cover: "madonna-rayoflight.webp", title: "Ray of Light", artist: "Madonna", year: 1998, descriptors: ["female-vocalist"] },
   { cover: "portishead-portishead.webp", title: "Portishead", artist: "Portishead", year: 1997, descriptors: ["melancholic", "nocturnal", "female-vocalist"] },
@@ -746,7 +749,10 @@
   { cover: "fishmans-uchunipponsetagaya.webp", title: "Uchu Nippon Setagaya", artist: "Fishmans", year: 1997, descriptors: ["atmospheric", "melancholic"] },
   { cover: "boardsofcanada-geogaddi.webp", title: "Geogaddi", artist: "Boards of Canada", year: 2002, descriptors: ["nocturnal", "atmospheric"] },
   { cover: "boardsofcanada-musichastherighttochildren.webp", title: "Music Has the Right to Children", artist: "Boards of Canada", year: 1998, descriptors: ["atmospheric", "sampling"] },
-  { cover: "portishead-dummy.webp", title: "Dummy", artist: "Portishead", year: 1994, descriptors: ["melancholic", "nocturnal", "female-vocalist"] }
+  { cover: "portishead-dummy.webp", title: "Dummy", artist: "Portishead", year: 1994, descriptors: ["melancholic", "nocturnal", "female-vocalist"] },
+  { cover: "zero7-whenitfalls.webp", title: "When It Falls", artist: "Zero7", year: 2004, descriptors: ["comforting", "nocturnal", "atmospheric", "female-vocalist"] },
+  { cover: "gaelle-transient.webp", title: "Transient", artist: "Gaelle", year: 2004, descriptors: ["sensual", "nocturnal", "atmospheric", "female-vocalist"] }
+       
 ];
 
 const tbody = document.getElementById("album-rows");
@@ -763,7 +769,64 @@ albums.forEach(function (album) {
     <td>${album.descriptors.join(", ").replaceAll("-", " ")}</td>
   `;
   tbody.appendChild(row);
-}); /* ai assisted */
+});
+      /* filter + search: ai assisted */
+const searchBox = document.getElementById("album-search");
+const filterBtns = document.querySelectorAll(".filter-btn");
+const clearBtn = document.getElementById("clear-filters");
+const noResults = document.getElementById("no-results");
+const activeFilters = new Set();
+
+function updateTable() {
+  const query = searchBox.value.toLowerCase().trim();
+  let visibleCount = 0;
+
+  tbody.querySelectorAll("tr").forEach(function (row) {
+    const rowTags = row.dataset.descriptors.split(" ");
+    const matchesSearch = row.textContent.toLowerCase().includes(query);
+    const matchesFilters = Array.from(activeFilters).every(function (tag) {
+      return rowTags.includes(tag);
+    });
+
+    const show = matchesSearch && matchesFilters;
+    row.hidden = !show;
+    if (show) visibleCount++;
+  });
+
+  noResults.hidden = visibleCount > 0;
+
+  filterBtns.forEach(function (btn) {
+    const isAll = btn.dataset.filter === "all";
+    const isActive = isAll
+      ? activeFilters.size === 0
+      : activeFilters.has(btn.dataset.filter);
+    btn.classList.toggle("active", isActive);
+  });
+}
+
+filterBtns.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const tag = btn.dataset.filter;
+    if (tag === "all") {
+      activeFilters.clear();
+    } else if (activeFilters.has(tag)) {
+      activeFilters.delete(tag);
+    } else {
+      activeFilters.add(tag);
+    }
+    updateTable();
+  });
+});
+
+clearBtn.addEventListener("click", function () {
+  activeFilters.clear();
+  searchBox.value = "";
+  updateTable();
+});
+
+searchBox.addEventListener("input", updateTable);
+updateTable();
+      /* ai assisted */
     </script>
   </body>
 </html>
